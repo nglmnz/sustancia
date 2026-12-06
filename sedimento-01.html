@@ -47,7 +47,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-4e220f1c46fbf15cd6b7314021729ad9.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-4734f1a591e1b404fad78abb58220eb2.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-296cc40bd391d1c62b06e7add63c44d1.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -142,6 +142,10 @@ ul.task-list li input[type="checkbox"] {
   <li class="nav-item">
     <a class="nav-link" href="./eu/index.html"> 
 <span class="menu-text">Euskara</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./pt/index.html"> 
+<span class="menu-text">Português</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -298,30 +302,33 @@ ul.task-list li input[type="checkbox"] {
     es:{"fundamentacion":"Fundamentación","pedagogia":"Modelo pedagógico","como-funciona":"Cómo funciona","universidades":"Universidades","equipo":"Equipo","piloto":"Prototipo"},
     en:{"fundamentacion":"Foundations","pedagogia":"Pedagogical model","como-funciona":"How it works","universidades":"Universities","equipo":"Team","piloto":"Prototype"},
     eu:{"fundamentacion":"Oinarri teorikoak","pedagogia":"Eredu pedagogikoa","como-funciona":"Nola funtzionatzen du?","universidades":"Unibertsitateak","equipo":"Lantaldea","piloto":"Prototipoa"}
+,
+    pt:{"fundamentacion":"Fundamentação","pedagogia":"Modelo pedagógico","como-funciona":"Como funciona","universidades":"Universidades","equipo":"Equipe","piloto":"Protótipo"}
   };
-  var localeNames={es:"Español",en:"English",eu:"Euskara"};
+  var localeNames={es:"Español",en:"English",eu:"Euskara",pt:"Português"};
   function init(){
     var path=window.location.pathname;
-    var locale=/\/eu\//.test(path)?"eu":/\/en\//.test(path)?"en":"es";
-    var base=path.replace(/(?:(?:en|eu)\/)?[^/]*$/,"");
+    var locale=/\/pt\//.test(path)?"pt":/\/eu\//.test(path)?"eu":/\/en\//.test(path)?"en":"es";
+    var base=path.replace(/(?:(?:en|eu|pt)\/)?[^/]*$/,"");
     var slug=(path.split("/").pop()||"index.html").replace(/\.html$/,"");
     var editorial = /^(sedimentos|sedimento-01)$/.test(slug);
     if(slugs.indexOf(slug)<0 && !editorial)slug="index";
     var prefix=function(lang){return lang==="es"?"":lang+"/";};
     var urlFor=function(lang,target){return base+prefix(lang)+target+".html";};
-    document.documentElement.setAttribute("lang",locale);
+    document.documentElement.setAttribute("lang",locale==="pt"?"pt-BR":locale);
     document.querySelectorAll(".navbar a[href]").forEach(function(a){
       var original=a.textContent.trim();
       var targetLanguage=Object.keys(localeNames).find(function(key){return original===localeNames[key];});
       if(targetLanguage){
         a.textContent=localeNames[targetLanguage];
-        a.setAttribute("href",urlFor(targetLanguage,editorial && targetLanguage!=="es"?"index":slug));
-        a.setAttribute("hreflang",targetLanguage);
-        a.setAttribute("lang",targetLanguage);
+        a.setAttribute("href",urlFor(targetLanguage,editorial && targetLanguage!=="es" && targetLanguage!=="pt"?"index":slug));
+        a.setAttribute("hreflang",targetLanguage==="pt"?"pt-BR":targetLanguage);
+        a.setAttribute("lang",targetLanguage==="pt"?"pt-BR":targetLanguage);
         a.setAttribute("aria-label",{
           es:"Ver esta página en español",
           en:"View this page in English",
-          eu:"Ikusi orri hau euskaraz"
+          eu:"Ikusi orri hau euskaraz",
+          pt:"Ver esta página em português"
         }[targetLanguage]);
         a.classList.add("s3-language-switch");
         if(targetLanguage===locale){
@@ -339,8 +346,8 @@ ul.task-list li input[type="checkbox"] {
         var destination=new URL(a.getAttribute("href"),window.location.href);
         if(destination.origin!==window.location.origin)return;
         if(/\/sedimentos\.html$/.test(destination.pathname)){
-          a.setAttribute("href",urlFor("es","sedimentos"));
-          if(locale!=="es")a.textContent="Sedimentos (ES)";
+          a.setAttribute("href",urlFor(locale==="pt"?"pt":"es","sedimentos"));
+          a.textContent=(locale==="es"||locale==="pt")?"Sedimentos":"Sedimentos (ES)";
           return;
         }
         var match=destination.pathname.match(/\/(index|fundamentacion|pedagogia|como-funciona|universidades|equipo|piloto)\.html$/);
@@ -355,15 +362,16 @@ ul.task-list li input[type="checkbox"] {
       footer.textContent={
         es:"Sustancia · Proyecto interdisciplinario en investigación y desarrollo · 2026",
         en:"Sustancia · Interdisciplinary research and development project · 2026",
-        eu:"Sustancia · Diziplinarteko ikerketa- eta garapen-proiektua · 2026"
+        eu:"Sustancia · Diziplinarteko ikerketa- eta garapen-proiektua · 2026",
+        pt:"Sustancia · Projeto interdisciplinar de pesquisa e desenvolvimento · 2026"
       }[locale];
     }
     var input=document.querySelector(".aa-Input");
-    if(input)input.setAttribute("placeholder",{es:"Buscar",en:"Search",eu:"Bilatu"}[locale]);
-    (editorial?["es"]:["es","en","eu"]).forEach(function(lang){
+    if(input)input.setAttribute("placeholder",{es:"Buscar",en:"Search",eu:"Bilatu",pt:"Buscar"}[locale]);
+    (editorial?["es","pt"]:["es","en","eu","pt"]).forEach(function(lang){
       var alternate=document.createElement("link");
       alternate.setAttribute("rel","alternate");
-      alternate.setAttribute("hreflang",lang);
+      alternate.setAttribute("hreflang",lang==="pt"?"pt-BR":lang);
       alternate.setAttribute("href",window.location.origin+urlFor(lang,slug));
       document.head.appendChild(alternate);
     });
@@ -416,12 +424,15 @@ footer.s4-habitat-footer .s4-capy-small{height:40%;top:43%}
 function init(){
 const scene=document.getElementById('sustancia-wetland');if(!scene)return;
 const english=location.pathname.includes('/en/');
-const base=new URL(english?'../assets/':'assets/',location.href);
+const portuguese=location.pathname.includes('/pt/');
+const basque=location.pathname.includes('/eu/');
+const base=new URL(english||portuguese||basque?'../assets/':'assets/',location.href);
+if(portuguese){scene.setAttribute('aria-label','Área úmida da Sustancia com capivaras caminhando');scene.querySelector('.s4-stage').setAttribute('aria-label','Duas capivaras passeiam e brincam em uma área úmida pixel art com uma rã e uma tartaruga');}
 scene.querySelector('.s4-land').src=new URL('wetland-pixel.jpeg',base).href;
 scene.querySelectorAll('.s4-sprite').forEach(el=>el.style.backgroundImage='url("'+new URL('capybara-walk.jpeg',base).href+'")');
 const footer=document.querySelector('footer.footer');if(footer){footer.classList.add('s4-habitat-footer');footer.prepend(scene);}else document.body.appendChild(scene);
 const button=scene.querySelector('button');const media=matchMedia('(prefers-reduced-motion: reduce)');let paused=media.matches;
-function update(){scene.dataset.paused=String(paused||media.matches);button.setAttribute('aria-pressed',scene.dataset.paused);button.disabled=media.matches;button.textContent=media.matches?(english?'Reduced motion':'Movimiento reducido'):paused?(english?'Resume animation':'Reanudar animación'):(english?'Pause animation':'Pausar animación');}
+function update(){scene.dataset.paused=String(paused||media.matches);button.setAttribute('aria-pressed',scene.dataset.paused);button.disabled=media.matches;button.textContent=media.matches?(portuguese?'Movimento reduzido':english?'Reduced motion':'Movimiento reducido'):paused?(portuguese?'Retomar animação':english?'Resume animation':'Reanudar animación'):(portuguese?'Pausar animação':english?'Pause animation':'Pausar animación');}
 button.addEventListener('click',()=>{paused=!paused;update()});media.addEventListener('change',()=>{paused=media.matches;update()});update();
 if('IntersectionObserver'in window)new IntersectionObserver(entries=>{scene.dataset.away=String(!entries[0].isIntersecting)},{rootMargin:'80px'}).observe(scene);
 }
