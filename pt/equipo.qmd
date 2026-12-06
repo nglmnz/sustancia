@@ -1,0 +1,42 @@
+---
+title: "Projeto e equipe"
+description: "A equipe interdisciplinar e os objetivos de pesquisa da Sustancia."
+lang: pt-BR
+---
+
+::: {.hero}
+<div class="eyebrow">Projeto interdisciplinar · em desenvolvimento</div>
+
+# Interpretar dados significa <em>desenvolver julgamento</em>
+
+<p class="hero-sub">A Sustancia reúne pesquisa social, ensino de estatística e desenvolvimento de software para explorar como estudantes podem raciocinar com dados sem abrir mão da autoria do trabalho intelectual.</p>
+:::
+
+## De onde vem o projeto {.seccion}
+
+A Sustancia nasceu de uma pergunta: o que acontece quando ferramentas analíticas e modelos generativos facilitam a obtenção de resultados estatísticos sem garantir que os usuários compreendam seu significado? O projeto propõe uma arquitetura de aprendizagem na qual estudantes interpretam resultados, recebem feedback formativo e revisam seu raciocínio.
+
+O conjunto de dados inicial do protótipo vem de uma pesquisa sobre habitus tecnológico e saúde mental em universitários ingressantes (*n* = 276, cinco cursos). O projeto agora se amplia para a aprendizagem estatística vinculada ao currículo. O desenho distingue executar um procedimento, interpretar os dados resultantes e reconhecer os limites de uma conclusão.
+
+## Nossa equipe {.seccion}
+
+<div class="v2-card-grid v2-team">
+  <article class="v2-card"><span class="v2-kicker">DESENHO PEDAGÓGICO · UAH</span><h3>Ángel Muñoz</h3><p>Sociologia, Universidad Alberto Hurtado.</p><p class="v2-small">Coordenação do projeto, modelo pedagógico e protótipo em R/Shiny. Desenvolve agentes especializados e a base curricular de conhecimento com Nicolás Ayarza.</p></article>
+  <article class="v2-card"><span class="v2-kicker">PESQUISA · UAH</span><h3>Tamara Gómez</h3><p>Sociologia, Universidad Alberto Hurtado.</p><p class="v2-small">Desenvolvimento acadêmico e de pesquisa, revisão bibliográfica, documentação e apoio à avaliação humana e à validação com Nicolás Williams.</p></article>
+  <article class="v2-card"><span class="v2-kicker">METODOLOGIA E VALIDAÇÃO · UC</span><h3>Nicolás Williams</h3><p>Mestrado em Sociologia, Pontificia Universidad Católica de Chile.</p><p class="v2-small">Desenho metodológico e avaliação: comparação de codificações humanas e de IA, kappa de Cohen para concordância entre avaliadores, análise de divergências e melhoria iterativa da rubrica, com Tamara Gómez.</p></article>
+  <article class="v2-card"><span class="v2-kicker">AGENTES E BASE DE CONHECIMENTO · DUOC UC</span><h3>Nicolás Ayarza</h3><p>Engenheiro de computação, DUOC UC.</p><p class="v2-small">Desenvolvimento de agentes especializados, processamento de fontes e base estruturada de conhecimento estatístico com Ángel Muñoz, preservando a proveniência e a revisão curricular humana.</p></article>
+</div>
+
+As afiliações acadêmicas descrevem a formação individual. **Não implicam patrocínio, endosso ou representação institucional formal.**
+
+<p class="s3-team-note"><strong>Frentes de trabalho atuais.</strong> A validação metodológica examinará a concordância entre codificação humana especializada e avaliação automatizada com o kappa de Cohen (ponderado quando apropriado para categorias ordinais). Paralelamente, a frente tecnológica fará curadoria de textos estatísticos autorizados, rastreará cada fonte e construirá atividades estruturadas com agentes especializados. São atividades planejadas, não resultados validados.</p>
+
+## Pesquisa e desenvolvimento {.seccion}
+
+A Sustancia é concebida tanto como ferramenta de aprendizagem quanto como possível ambiente de pesquisa sobre processos educacionais. Interessa investigar a persistência de equívocos, diferenças entre operações estatísticas, mudanças nos argumentos após o feedback e transferência de princípios para novos contextos.
+
+As próximas etapas preveem um banco curricular revisado por humanos, diagnóstico inicial, perfil multidimensional de domínio e regras explícitas de seleção de atividades. Esses componentes ainda não foram plenamente implementados nem validados.
+
+## Contato {.seccion}
+
+[Entre em contato com o projeto](mailto:anmunozr@alumnos.uahurtado.cl) · [Sustancia no GitHub](https://github.com/nglmnz/sustancia)

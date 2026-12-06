@@ -95,5 +95,21 @@ jobs:
                       raise AssertionError(f"Unrendered QMD link in {p}: {href}")
                   if href.endswith(".html"):
                       assert (p.parent/href).resolve().exists(), f"Broken internal link in {p}: {href}"
-          print("OK: Spanish, English and Basque sections, metadata and working links")
+          for name in pages:
+              p=Path("_site/pt")/(name+".html")
+              assert p.exists(), f"Portuguese page missing: {p}"
+              html=p.read_text(encoding="utf-8")
+              assert re.search(r'lang="pt(?:-BR)?"',html[:500],re.I), f"Portuguese metadata missing: {name}"
+              assert '&lt;div class=' not in html, f"Escaped Portuguese component: {name}"
+              assert "Português" in html, f"Portuguese switch missing: {name}"
+              for href in re.findall(r'href="([^"]+)"',html):
+                  if href.startswith(("http:","https:","#","mailto:","javascript:")):
+                      continue
+                  assert not href.endswith(".qmd"), f"Unrendered link: {href}"
+                  if href.endswith(".html"):
+                      assert (p.parent/href).resolve().exists(), f"Broken Portuguese link: {href}"
+          assert "data-s3-examples" in Path("_site/pt/index.html").read_text(encoding="utf-8")
+          assert "data-s3-mastery" in Path("_site/pt/pedagogia.html").read_text(encoding="utf-8")
+          assert "var isPortuguese" in js and "Evidência observável:" in js
+          print("OK: Spanish, English, Basque and Portuguese sections, metadata and working links")
           PY

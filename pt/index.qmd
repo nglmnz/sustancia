@@ -1,0 +1,159 @@
+---
+title: "Sustancia"
+description: "Um projeto para aprender a raciocinar com evidências estatísticas."
+lang: pt-BR
+---
+
+```{=html}
+<div id="intro-splash" class="s3-intro" aria-label="Introdução audiovisual da Sustancia">
+  <video id="intro-video" autoplay muted playsinline preload="auto" poster="../assets/portada sustancia.png" aria-label="Vídeo de introdução da Sustancia">
+    <source src="../video_entrada.mp4" type="video/mp4">
+  </video>
+  <button type="button" id="btn-saltar-intro" class="s3-skip">Pular introdução →</button>
+</div>
+<noscript><style>#intro-splash{display:none!important}</style></noscript>
+```
+
+::: {.hero}
+<div class="eyebrow">Sustancia · laboratório de aprendizagem estatística · em desenvolvimento</div>
+
+# Ler uma tabela não é o mesmo que interpretá-la.
+
+<p class="hero-sub"><strong>Sustancia</strong> é um jogo pedagógico na web que ajuda estudantes a interpretar resultados estatísticos em contexto, na sociologia, psicologia, políticas públicas, saúde e outras áreas. O protótipo atual convida os jogadores a escrever suas próprias interpretações e receber feedback formativo. A próxima etapa explora um diagnóstico inicial, um perfil multidimensional de domínio e atividades que respondam às trajetórias de aprendizagem.</p>
+
+<p class="s3-opening-thesis">O raciocínio estatístico não é uma subida linear de uma resposta simples a outra complexa. Ele reúne conhecimentos conceituais, operações estatísticas, interpretação, julgamento crítico e capacidade de revisar argumentos. A Sustancia explora como aprender nessas dimensões interligadas.</p>
+
+![](../assets/portada sustancia.png){.s3-hero-art alt="Identidade visual do projeto Sustancia"}
+:::
+
+<p class="v2-lead"><strong>Aprender estatística significa aprender a pensar com dados.</strong> Chegar a um resultado numérico não basta: é necessário compreender seu significado, questionar suas limitações e transferir o que aprendemos.</p>
+
+<div class="v2-actions"><a href="como-funciona.qmd" class="v2-btn v2-primary">Como será a aprendizagem →</a><a href="piloto.qmd" class="v2-btn">Explore o protótipo atual ↗</a></div>
+
+## A diferença está em quem realiza o trabalho intelectual {.seccion}
+
+A IA pode entregar uma resposta pronta ou ajudar alguém a revisar a própria interpretação. A Sustancia propõe o segundo caminho: produzir, receber feedback e pensar novamente.
+
+```{=html}
+<figure class="s3-architecture-art">
+  <img src="../assets/arquitecturas-aprendizaje.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="Duas arquiteturas de aprendizagem em um templo pixel art: à esquerda o estudante recebe respostas prontas; à direita escreve, constrói e fortalece seu conhecimento com perguntas da IA.">
+  <figcaption class="s3-architecture-captions">
+    <p><strong>Delegar a resposta</strong>O resultado se acumula fora do estudante; perde-se a oportunidade de praticar.</p>
+    <p><strong>Construir compreensão</strong>O estudante produz, revisa e aplica; o conhecimento se desenvolve nele.</p>
+  </figcaption>
+</figure>
+```
+
+[Explore os fundamentos conceituais →](fundamentacion.qmd)
+
+## O raciocínio estatístico tem mais de uma dimensão {.seccion}
+
+**O raciocínio estatístico não é uma habilidade única, e aprendê-lo não é percorrer um caminho linear universal.** Envolve compreender conceitos, selecionar e aplicar procedimentos, interpretar evidências em contexto, examinar incertezas e pressupostos e revisar argumentos. Um estudante pode dominar uma área e ainda estar desenvolvendo outra.
+
+**N1–N4 descreve a profundidade interpretativa — apenas uma dimensão do perfil de domínio proposto.** É uma lente útil para comparar interpretações de determinado resultado, não uma sequência obrigatória de quatro etapas.
+
+Um estudante pode acertar o cálculo e ter dificuldades para interpretá-lo. Outro pode raciocinar criticamente, mas precisar praticar procedimentos. Por isso, o perfil proposto distingue **conceitos, operações, profundidade interpretativa, erros recorrentes e desenvolvimento ao longo do tempo**, em vez de reduzir a aprendizagem a uma única nota.
+
+<div class="v2-card-grid">
+<article class="v2-card"><span class="v2-kicker">01 · CONCEITOS</span><h3>O que você compreende</h3><p>Variáveis, medidas, gráficos, distribuições e conceitos estatísticos em diferentes níveis de estudo.</p></article>
+<article class="v2-card"><span class="v2-kicker">02 · OPERAÇÕES</span><h3>O que você consegue fazer</h3><p>Reconhecer, descrever, calcular, comparar, interpretar, contextualizar, criticar e transferir.</p></article>
+<article class="v2-card"><span class="v2-kicker">03 · INTERPRETAÇÃO</span><h3>A profundidade do seu raciocínio</h3><p>N1 leitura técnica; N2 interpretação estatística; N3 interpretação substantiva; N4 reflexão crítica.</p></article>
+<article class="v2-card"><span class="v2-kicker">04 · TRAJETÓRIA</span><h3>Como seu pensamento muda</h3><p>Respostas iniciais, feedback e revisões podem fornecer novas evidências de aprendizagem.</p></article>
+</div>
+
+[Explore dois perfis de domínio simulados →](pedagogia.qmd)
+
+## Veja a diferença {.seccion}
+
+Considere **uma dimensão do modelo: a profundidade interpretativa**. As respostas abaixo usam a mesma tabela de regressão ilustrativa. A comparação mostra diferentes formas de interpretar um resultado; não define um percurso obrigatório N1 → N4 nem abrange todo o raciocínio estatístico.
+
+<table class="demo-tabla">
+<caption>Exemplo ilustrativo de regressão para fins didáticos; os números não são estimativas verificadas do estudo.</caption>
+<thead><tr><th>Preditor</th><th>β</th><th>p</th></tr></thead>
+<tbody><tr><td>Uso compulsivo (IDA)</td><td>.38</td><td>&lt; .001</td></tr>
+<tr><td>Gênero (mulher)</td><td>.24</td><td>.002</td></tr>
+<tr class="fila-ns"><td>Tempo de tela</td><td>.05</td><td>.41</td></tr></tbody>
+</table>
+
+::: {.comparacion}
+<div class="carta carta-n1">
+<span class="nivel-tag">NÍVEL 1 · LEITURA TÉCNICA</span>
+<p>“Uso compulsivo e gênero são estatisticamente significativos (p &lt; .05). Tempo de tela não é estatisticamente significativo.”</p>
+<div class="veredicto">Leitura técnica: identifica a significância estatística sem discutir ainda a questão substantiva.</div>
+</div>
+
+<div class="carta carta-n3">
+<span class="nivel-tag">NÍVEL 3 · INTERPRETAÇÃO SUBSTANTIVA</span>
+<p>“Neste modelo ilustrativo, o uso compulsivo apresenta associação positiva com pior saúde mental, enquanto o tempo de tela não tem coeficiente estatisticamente significativo. Isso suscita questões sobre padrões de uso, além da duração, sem provar causalidade nem demonstrar que o tempo de tela não tem efeito.”</p>
+<div class="veredicto">Interpretação substantiva: relaciona as estimativas à questão de pesquisa e reconhece o que as evidências não permitem afirmar.</div>
+</div>
+:::
+
+<p class="s3-example-note"><strong>O que essa comparação mostra — e o que não mostra:</strong> N1 e N3 são exemplos de profundidade interpretativa, não classificações globais do estudante. Um valor-p não significativo não é evidência de efeito nulo, e uma associação não estabelece causalidade por si só. Outras tarefas mobilizam outras dimensões do perfil.</p>
+
+## Da resposta à revisão {.seccion}
+
+**O mesmo ciclo de aprendizagem pode apoiar diferentes formas de raciocínio.** Escolha um caso das ciências sociais, saúde, pesquisas ou engenharia e percorra cinco etapas. Veja como o feedback pode incentivar a revisão de uma resposta em vez de entregar uma conclusão pronta.
+
+```{=html}
+<div class="s3-examples" data-s3-examples>
+  <div class="s3-examples-top"><span class="v2-kicker">LABORATÓRIO · QUATRO CONTEXTOS</span><span class="s3-example-counter" data-s3-example-counter>1 de 5 · exemplo simulado</span></div>
+  <div class="s3-example-choices" role="group" aria-label="Escolha um contexto estatístico">
+    <button type="button" data-s3-example="ingresos" aria-pressed="true">Renda</button>
+    <button type="button" data-s3-example="salud" aria-pressed="false">Saúde</button>
+    <button type="button" data-s3-example="encuestas" aria-pressed="false">Pesquisas</button>
+    <button type="button" data-s3-example="ingenieria" aria-pressed="false">Engenharia</button>
+  </div>
+  <div class="s3-example-timeline" role="group" aria-label="Explore o ciclo de aprendizagem">
+    <button type="button" data-s3-stage="0" aria-pressed="true">1. Desafio</button>
+<button type="button" data-s3-stage="1" aria-pressed="false">2. Resposta</button>
+<button type="button" data-s3-stage="2" aria-pressed="false">3. Feedback</button>
+<button type="button" data-s3-stage="3" aria-pressed="false">4. Revisão</button>
+<button type="button" data-s3-stage="4" aria-pressed="false">5. Evidências</button>
+  </div>
+  <div class="s3-example-panel" aria-live="polite">
+    <span class="v2-kicker" data-s3-example-role>Desafio de aprendizagem</span>
+    <h3 data-s3-example-heading>Renda e valores extremos · Ciências sociais</h3>
+    <p data-s3-example-text>Em um município, a renda média é muito superior à mediana. O que isso pode significar?</p>
+    <button type="button" class="s3-next" data-s3-example-next>Veja a próxima etapa →</button>
+  </div>
+  <p class="v2-small">Demonstrações hipotéticas, não conversas reais de estudantes nem evidências de eficácia. Os estudantes elaboram as próprias respostas; a IA não realiza esse trabalho por eles.</p>
+</div>
+```
+
+## Como deverá funcionar {.seccion}
+
+O desenho adaptativo prevê **diagnóstico inicial**, **perfil multidimensional de domínio**, seleção de atividades vinculadas ao currículo e ciclo de revisão orientada. Os estudantes começam enfrentando desafios oferecidos pelo sistema; **não enviam documentos**. Os materiais e exercícios são revisados pela equipe acadêmica.
+
+<div class="v2-actions"><a class="v2-btn v2-primary" href="como-funciona.qmd">Acompanhe a trajetória do estudante →</a><a class="v2-btn" href="universidades.qmd">Para universidades →</a></div>
+
+## Os fundamentos intelectuais {.seccion}
+
+```{=html}
+<div class="marco-layout">
+  <div class="marco-texto"><div class="cita-marco">O projeto se inspira em Gilbert Simondon: aprender estatística é mais do que operar técnicas. Envolve compreender as decisões que produzem resultados, seus pressupostos e as conclusões que não podem sustentar.</div></div>
+  <div class="marco-video"><video autoplay loop muted playsinline class="video-chico" aria-label="Vídeo ilustrativo do projeto"><source src="../maya.mp4" type="video/mp4">Seu navegador não suporta vídeo.</video></div>
+</div>
+```
+
+O material original do protótipo vem de uma pesquisa empírica sobre habitus tecnológico e saúde mental em universitários ingressantes (*n* = 276). A proposta educacional mais ampla abrange agora a aprendizagem estatística em diversas disciplinas.
+
+## Estado do projeto {.seccion}
+
+Nem todos os componentes da Sustancia estão disponíveis. As distinções abaixo separam o que pode ser explorado hoje do que está em concepção.
+
+```{=html}
+<div class="s3-status-grid">
+  <article class="s3-status"><span class="s3-badge s3-now">DISPONÍVEL</span><h3>Protótipo Shiny</h3><p>Tarefas interpretativas e uma abordagem inicial de feedback formativo.</p></article>
+  <article class="s3-status"><span class="s3-badge s3-now">DOCUMENTADO</span><h3>Modelo pedagógico</h3><p>Taxonomia de erros, N1–N4 e fundamentos teóricos.</p></article>
+  <article class="s3-status"><span class="s3-badge s3-next-state">EM DESENVOLVIMENTO</span><h3>Perfil de domínio</h3><p>Diagnóstico inicial e perfil multidimensional baseado em evidências.</p></article>
+  <article class="s3-status"><span class="s3-badge s3-next-state">PLANEJADO</span><h3>Adaptação e painéis</h3><p>Feedback recursivo, seleção de atividades e ferramentas para docentes e instituições.</p></article>
+</div>
+```
+
+[Leia os fundamentos teóricos →](fundamentacion.qmd) · [Explore o modelo pedagógico →](pedagogia.qmd)
+
+```{=html}
+<script src="../assets/sustancia-interactions.js" defer></script>
+```
+

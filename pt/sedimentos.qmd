@@ -1,0 +1,39 @@
+---
+title: "Sedimentos"
+lang: pt-BR
+page-layout: full
+toc: false
+format:
+  html:
+    css: ../assets/sedimentos/sedimentos.css
+---
+
+```{=html}
+<div class="sed-portal">
+  <header class="sed-salar" aria-label="Capa editorial de Sedimentos">
+    <img class="sed-landscape" src="../assets/sedimentos/salar.webp" width="240" height="120" alt="Paisagem pixel art de um salar andino: montes brancos de sal, reflexos na água azul e montanhas no horizonte.">
+    <div class="sed-salar-copy">
+      <span class="sed-eyebrow">Sustancia / Arquivo editorial</span>
+      <h1>Sedimentos</h1>
+      <p>Depósitos de ideias, leituras e descobertas que se acumulam, se misturam e dão origem a nova matéria.</p>
+      <a class="sed-jump" href="#ensayos">Explorar os ensaios ↓</a>
+    </div>
+    <a class="sed-mound-link" href="sedimento-01.html"><span>01 · Ensaio publicado</span><strong>Devorar o conhecimento ↗</strong></a>
+  </header>
+  <div class="sed-introduction">
+    <p class="sed-eyebrow">Sobre Sedimentos</p>
+    <p>Um arquivo vivo das ideias que dão forma à Sustancia. Reunimos ensaios, curiosidades e derivas intelectuais que alimentam o projeto de diferentes lugares: sociologia, pedagogia, arte, cultura latino-americana, materialidade tecnológica e reflexão crítica.</p>
+    <p class="sed-small">A paisagem se inspira nos salares do triângulo do lítio. Os montes de sais evocam a acumulação e transformação da matéria: uma metáfora editorial, não uma representação de lítio puro.</p>
+  </div>
+  <section id="ensayos" class="sed-archive" aria-labelledby="sed-archive-title">
+    <div class="sed-archive-head"><div><span class="sed-eyebrow">01 / Estratos do pensamento</span><h2 id="sed-archive-title">Ensaios</h2></div><span class="sed-count">01 publicado</span></div>
+    <!-- Cada nuevo ensayo se añade aquí con su número, fecha, imagen, bajada y enlace a su página independiente. -->
+    <article class="sed-entry">
+      <div class="sed-index" aria-hidden="true">01</div>
+      <a class="sed-entry-art" href="sedimento-01.html" aria-label="Ler Devorar o conhecimento"><img src="../assets/sedimentos/ensayo-01.webp" width="160" height="80" loading="lazy" alt="Ilustração pixel art: uma figura devora páginas de um livro."></a>
+      <div class="sed-entry-text"><p class="sed-eyebrow">Epistemologia · Cultura · Novembro de 2026</p><h3><a href="sedimento-01.html">Devorar o conhecimento</a></h3><p class="sed-deck">De Pierre Bourdieu à antropofagia cultural brasileira.</p><p>Apropriação, digestão e transformação do conhecimento como problema cultural, pedagógico e latino-americano.</p><a class="sed-read" href="sedimento-01.html">Ler ensaio →</a></div>
+    </article>
+    <p class="sed-next-note">O arquivo crescerá com novas publicações.</p>
+  </section>
+</div>
+```

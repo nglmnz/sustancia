@@ -1,0 +1,149 @@
+---
+title: "Devorar o conhecimento"
+description: "De Pierre Bourdieu à antropofagia cultural brasileira: uma aproximação epistemológica à Sustancia."
+lang: pt-BR
+page-layout: full
+toc: false
+format:
+  html:
+    css: ../assets/sedimentos/sedimentos.css
+---
+
+```{=html}
+<header class="sed-tropical">
+  <div class="sed-tropical-copy">
+    <a class="sed-back" href="sedimentos.html">← Voltar a Sedimentos</a>
+    <p class="sed-eyebrow">Sedimento 01 / Novembro de 2026</p>
+    <h1>Devorar o conhecimento</h1>
+    <p class="sed-subtitle">De Pierre Bourdieu à antropofagia cultural brasileira: uma aproximação epistemológica à Sustancia.</p>
+    <p class="sed-tropical-tags">Sociologia · Arte · Aprendizagem · América Latina</p>
+  </div>
+  <figure class="sed-tropical-art"><img src="../assets/sedimentos/ensayo-01.webp" width="160" height="80" alt="Figura devorando páginas, uma metáfora pixel art da antropofagia cultural."><figcaption>Ilustração editorial original · Sustancia</figcaption></figure>
+</header>
+<nav class="sed-chapters" aria-label="Índice do ensaio">
+<a href="#incorporacion">I. Incorporação</a><a href="#brasil">II. Brasil</a><a href="#libro">III. Comer um livro</a><a href="#sustancia">IV. Sustancia</a><a href="#epistemologia">V. Epistemologia</a><a href="#referencias">Leituras</a>
+</nav>
+```
+
+::: {.sed-essay-body}
+
+O que realmente fazemos quando dizemos que devoramos um livro?
+
+Essa expressão cotidiana, aparentemente trivial, permite estabelecer um encontro entre duas tradições intelectuais e culturais provenientes de geografias muito distintas: a sociologia de Pierre Bourdieu e a antropofagia cultural brasileira, retomada posteriormente pelo movimento tropicalista.
+
+Ambas nos oferecem elementos para pensar o que significa adquirir conhecimento, incorporá-lo e transformá-lo em algo próprio.
+
+## I. O conhecimento que se faz corpo {#incorporacion}
+
+Em sua teoria dos capitais, Pierre Bourdieu distingue diferentes estados do capital cultural. Um deles, o estado incorporado, é particularmente relevante para compreender os processos de aprendizagem.
+
+A incorporação do capital cultural pressupõe um trabalho de assimilação que exige investimento pessoal de tempo. Podemos adquirir um livro, ter acesso a uma obra de arte ou dispor de uma enorme quantidade de informações, mas sua mera posse não implica que tenhamos incorporado aquilo que contêm.
+
+Ler, ouvir música, visitar um museu, aprender a interpretar uma pesquisa ou participar de determinados espaços de socialização são experiências por meio das quais adquirimos disposições, sensibilidades, habilidades e esquemas de interpretação do mundo.
+
+Essas experiências contribuem para configurar nosso habitus, entendido como um conjunto de disposições socialmente adquiridas que orientam nossas maneiras de perceber, pensar e agir.
+
+No entanto, esse processo não ocorre no vazio. As condições materiais de existência, a disponibilidade de tempo, as experiências familiares e as oportunidades educacionais intervêm nas possibilidades de incorporar diferentes formas de capital cultural.
+
+**O conhecimento incorporado não pode ser transferido instantaneamente nem adquirido por delegação.**
+
+Essa ideia adquire particular relevância em uma época em que podemos delegar uma parte crescente de nossas atividades intelectuais a sistemas de inteligência artificial.
+
+## II. O Brasil e a arte de devorar {#brasil}
+
+Várias décadas antes da sistematização dessas ideias por Bourdieu, gestava-se no Brasil uma das propostas culturais mais instigantes do pensamento latino-americano.
+
+Em 1928, Oswald de Andrade publicou seu *Manifesto Antropófago*, estreitamente vinculado à obra da artista Tarsila do Amaral.
+
+A antropofagia cultural retomava metaforicamente práticas rituais de determinados povos indígenas brasileiros, nas quais a devoração do outro podia adquirir um significado simbólico de apropriação e transformação de suas qualidades.
+
+Andrade transportou essa imagem para o terreno da produção cultural.
+
+Diante da dependência intelectual e artística em relação à Europa, a proposta antropofágica não consistia em rejeitar tudo o que vinha de fora, mas em devorá-lo, digeri-lo e transformá-lo por meio das particularidades da experiência brasileira.
+
+Décadas mais tarde, essa tradição encontraria uma nova expressão no tropicalismo.
+
+Em 1967, o artista Hélio Oiticica apresentou sua instalação *Tropicália*, obra que convidava o espectador a se envolver corporal e sensorialmente com o espaço artístico. Pouco depois, Caetano Veloso retomaria seu nome em uma canção que se tornaria uma das referências do movimento tropicalista.
+
+Com artistas como Gilberto Gil, Gal Costa, Tom Zé e Os Mutantes, o tropicalismo articulou expressões populares, experimentação artística, influências internacionais e reflexões sobre a sociedade brasileira em um contexto marcado pela ditadura militar.
+
+Sua riqueza residia precisamente na capacidade de transformar materiais culturais heterogêneos em novas possibilidades expressivas, sem reduzir a complexidade histórica do Brasil a uma identidade homogênea.
+
+**A diversidade não era um obstáculo à criação. Era sua matéria-prima.**
+
+## III. Devorar um livro {#libro}
+
+O que acontece, então, quando afirmamos que devoramos um livro?
+
+A partir da sociologia de Bourdieu, poderíamos interpretar essa expressão como uma metáfora do trabalho de incorporação do conhecimento: dedicamos tempo a um objeto cultural, interpretamo-lo e adquirimos novas ferramentas para compreender o mundo.
+
+A partir da antropofagia cultural brasileira, podemos ir um passo além. Não apenas incorporamos algo externo, como também temos a possibilidade de transformá-lo por meio de nossas próprias experiências, perguntas e condições de existência.
+
+**O livro nos transforma, mas nós também transformamos aquilo que lemos.**
+
+Aprender, a partir desse encontro conceitual, não consiste exclusivamente em acumular informações. Implica desenvolver a capacidade de metabolizá-las, estabelecer relações, produzir novas interpretações e gerar conhecimento situado.
+
+## IV. O que tudo isso tem a ver com a Sustancia? {#sustancia}
+
+A Sustancia nasce de uma inquietação pedagógica: como contribuir para o desenvolvimento de capacidades de interpretação, raciocínio e pensamento autônomo em uma sociedade atravessada pela inteligência artificial.
+
+Nessa perspectiva, a tecnologia educacional não deveria substituir o trabalho de incorporação do conhecimento, mas criar melhores condições para que ele aconteça.
+
+Por isso, na Sustancia nos interessa que os estudantes elaborem interpretações próprias, enfrentem problemas, cometam erros, recebam feedback e possam transformar progressivamente suas formas de raciocínio.
+
+Nosso vetor de domínio busca reconhecer precisamente o caráter multidimensional desse processo. Aprender não significa apenas alcançar uma pontuação superior, mas desenvolver diferentes capacidades que possam ser mobilizadas diante de novos problemas e contextos.
+
+A inteligência artificial pode acompanhar esse processo, mas não pode realizar por nós o trabalho pessoal de incorporação.
+
+Essa reflexão também alcança a dimensão tecnológica do projeto. Desenvolver infraestrutura própria, experimentar modelos locais e promover a soberania tecnológica implica perguntar como podemos nos apropriar criticamente de tecnologias produzidas em outros contextos e transformá-las de acordo com nossas necessidades.
+
+Não se trata de rejeitar o conhecimento produzido em outros lugares, mas de desenvolver capacidades próprias para interpretá-lo, modificá-lo e produzir novas possibilidades a partir dele.
+
+## V. Uma epistemologia em construção {#epistemologia}
+
+A Sustancia não pretende encontrar seus fundamentos em uma única disciplina, tradição intelectual ou geografia.
+
+Sua construção se nutre de encontros entre a sociologia, a pedagogia, as ciências da computação, a estatística, as artes e as experiências culturais de diferentes territórios.
+
+Esse encontro entre Pierre Bourdieu e a antropofagia cultural brasileira constitui uma primeira aproximação ao que provisoriamente poderíamos denominar uma epistemologia da metabolização do conhecimento.
+
+Uma maneira de pensar a aprendizagem como incorporação, apropriação crítica e transformação.
+
+Em tempos em que acessar informações é cada vez mais simples, talvez o desafio educacional fundamental não seja consumir mais conhecimento, mas desenvolver as capacidades necessárias para digeri-lo, transformá-lo e torná-lo próprio.
+
+Porque não basta ter acesso ao conhecimento.
+
+::: {.sed-final-line}
+É preciso transformá-lo em substância.
+:::
+
+:::
+
+::: {.sed-references #referencias}
+
+## Materiais de origem
+
+As referências que alimentam o ensaio, para continuar a exploração.
+
+### Textos de origem
+
+- Bourdieu, P. (1986). [The Forms of Capital](https://web.stanford.edu/~eckert/PDF/Bourdieu1986.pdf) · Universidade Stanford (cópia do capítulo).
+- Andrade, O. (1928). [Manifesto antropófago](https://icaa.mfah.org/s/es/item/771303) · International Center for the Arts of the Americas, Museum of Fine Arts, Houston.
+
+### Arte, arquivos e divulgação cultural
+
+- [Hélio Oiticica e Tropicália](https://www.museoreinasofia.es/colecciones/artista/oiticica-helio/) · Museo Nacional Centro de Arte Reina Sofía.
+- [Revista de Antropofagia: número inaugural de 1928](https://sgpa.webhostusp.sti.usp.br/modernismo/artigos.php?ano=1928&mod=1&ordenar=3&pag=1&per=408) · Universidade de São Paulo.
+
+### Artigos científicos e trabalhos acadêmicos
+
+- [Reminiscências da Antropofagia oswaldiana](https://revistas.usp.br/leviathan/pt_BR/article/view/150302) · *Leviathan*, Universidade de São Paulo.
+- [Oswaldo Costa, Antropofagia, y la crítica caníbal de la modernidad colonial](https://cultureandhistory.revistas.csic.es/index.php/cultureandhistory/article/view/82) · *Culture & History Digital Journal*, CSIC.
+- [Políticas da indigestão (Antropofagia revisitada)](https://revistas.usp.br/ars/es/article/view/197334) · *ARS*, Universidade de São Paulo.
+- [Antropofagia: palimpsesto selvagem](https://teses.usp.br/teses/disponiveis/8/8151/tde-04082016-165033/pt-br.html) · Tese, Universidade de São Paulo.
+
+:::
+
+::: {.sed-return}
+[← Voltar ao salar de Sedimentos](sedimentos.qmd) · [Fundamentação da Sustancia](fundamentacion.qmd)
+:::

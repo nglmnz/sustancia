@@ -1,0 +1,24 @@
+---
+title: "Explore o protótipo"
+description: "Protótipo experimental atual do jogo Sustancia."
+lang: pt-BR
+page-layout: full
+---
+
+::: {.hero}
+<div class="eyebrow">Versão experimental</div>
+
+# Explore o <em>protótipo atual</em>
+
+<p class="hero-sub">Esta experiência está centrada na interpretação de resultados estatísticos, na elaboração de respostas e no feedback formativo. O diagnóstico adaptativo, o perfil longitudinal de domínio e os painéis institucionais fazem parte de uma etapa posterior.</p>
+:::
+
+O aplicativo incorporado abaixo está hospedado externamente em R/Shiny; sua disponibilidade depende do serviço de hospedagem. **A interface atual do jogo está em espanhol e ainda não foi traduzida para o português.** Não insira informações pessoais ou dados acadêmicos sensíveis nesta versão experimental.
+
+<div class="v2-pilot-shell">
+  <iframe src="https://tbu8oh-angel0dario-munoz0ra0iman.shinyapps.io/app_v2_0309/" title="Protótipo experimental R/Shiny da Sustancia — interface em espanhol" loading="lazy" width="100%" height="780" style="border:0;border-radius:10px;"></iframe>
+</div>
+
+[Abra o protótipo em outra aba caso não carregue ↗](https://tbu8oh-angel0dario-munoz0ra0iman.shinyapps.io/app_v2_0309/)
+
+[Conheça a trajetória adaptativa proposta →](como-funciona.qmd)

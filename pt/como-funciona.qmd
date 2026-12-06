@@ -1,0 +1,76 @@
+---
+title: "Como funciona"
+description: "Do diagnóstico inicial à revisão do raciocínio estatístico: o percurso de aprendizagem proposto pela Sustancia."
+lang: pt-BR
+toc: true
+---
+
+::: {.hero}
+<div class="eyebrow">Experiência de aprendizagem · arquitetura proposta</div>
+
+# Uma trajetória de aprendizagem que <em>se adapta a você</em>
+
+<p class="hero-sub">A Sustancia busca reconhecer o ponto de partida de cada estudante, oferecer desafios relevantes e transformar o feedback em outra oportunidade para pensar. Esta página descreve a experiência prevista: nem todos os componentes foram implementados no piloto atual.</p>
+:::
+
+## A trajetória do estudante {.seccion}
+
+<div class="v2-steps" aria-label="Trajetória de aprendizagem proposta">
+  <div class="v2-step"><span class="v2-step-num">01</span><div><h3>Diagnóstico inicial</h3><p>Atividades breves exploram conhecimentos prévios, familiaridade com conceitos estatísticos e formas de raciocínio. O objetivo é compreender o ponto de partida, não atribuir um rótulo permanente.</p></div></div>
+  <div class="v2-step"><span class="v2-step-num">02</span><div><h3>Perfil inicial de domínio</h3><p>Uma estimativa inicial abrange conceitos, operações e profundidade interpretativa. O que ainda não foi observado permanece desconhecido, em vez de ser tratado como incapacidade.</p></div></div>
+  <div class="v2-step"><span class="v2-step-num">03</span><div><h3>O jogo começa</h3><p>Um desafio vinculado ao currículo convida o estudante a ler uma tabela, calcular uma medida, comparar resultados, interpretar dados ou examinar limitações.</p></div></div>
+  <div class="v2-step"><span class="v2-step-num">04</span><div><h3>Resposta autônoma</h3><p>O estudante produz sua própria resposta: interpretação escrita, preenchimento de uma afirmação, comparação explicada ou cálculo, conforme a atividade.</p></div></div>
+  <div class="v2-step"><span class="v2-step-num">05</span><div><h3>Feedback e conversa epistemológica</h3><p>O sistema aponta uma dificuldade e propõe perguntas que incentivam o contraste, a reconsideração ou a justificativa. A IA não deve simplesmente fornecer uma interpretação pronta.</p></div></div>
+  <div class="v2-step"><span class="v2-step-num">06</span><div><h3>Revisão e novas evidências</h3><p>A resposta revisada pode mostrar se um erro foi corrigido, se novas evidências foram incorporadas ou se um princípio foi transferido para outro contexto.</p></div></div>
+  <div class="v2-step"><span class="v2-step-num">07</span><div><h3>O próximo desafio</h3><p>Novas evidências atualizam o perfil e orientam uma seleção de atividades com critérios explícitos. É possível reforçar um pré-requisito, aprofundar uma interpretação ou mudar de contexto.</p></div></div>
+</div>
+
+## Revisar — não apenas tentar de novo {.seccion}
+
+<div class="v2-dialog" aria-label="Conversa epistemológica ilustrativa">
+  <div class="v2-dialog-header">EXEMPLO ILUSTRATIVO · MÉDIAS E VALORES EXTREMOS</div>
+  <div class="v2-bubble v2-system"><strong>Desafio.</strong> A renda média é substancialmente superior à renda mediana. O que poderia explicar isso?</div>
+  <div class="v2-bubble v2-student"><strong>Primeira resposta.</strong> A média é maior porque a maioria das pessoas ganha esse valor.</div>
+  <div class="v2-bubble v2-system"><strong>Pergunta orientadora.</strong> A média necessariamente descreve o que a maioria ganha? E se poucas pessoas tiverem rendas excepcionalmente altas?</div>
+  <div class="v2-bubble v2-student"><strong>Resposta revisada.</strong> Algumas rendas muito altas podem elevar a média; não posso concluir que a maioria recebe esse valor.</div>
+  <div class="v2-dialog-footer">O sistema proposto poderia registrar as duas respostas, o feedback e a mudança observada — sem tratar uma revisão como prova de domínio estável.</div>
+</div>
+
+Uma conversa epistemológica pode envolver uma **fonte**, um **problema**, uma **posição**, **contraste**, **transferência** e **aplicação**. São movimentos pedagógicos, não um roteiro rígido de seis perguntas.
+
+## O que muda no perfil? {.seccion}
+
+<div class="v2-panel">
+  <p>O vetor de domínio não é uma nota única. Combina evidências do que o estudante sabe, consegue fazer e ainda precisa praticar.</p>
+  <div class="v2-pill-grid"><span>Conceitos</span><span>Operações</span><span>Profundidade N1–N4</span><span>Erros recorrentes</span><span>Pré-requisitos</span><span>Trajetória e revisão</span></div>
+  <p class="v2-small">Esses indicadores exigem calibração e validação antes de orientar decisões educacionais reais.</p>
+</div>
+
+## Das fontes estatísticas às atividades de aprendizagem {.seccion}
+
+A equipe construirá uma **base estruturada de conhecimento estatístico** a partir de programas de disciplinas, livros, artigos e outros materiais com direitos de uso adequados. Agentes especializados auxiliarão na extração de conceitos, exemplos resolvidos, operações e exercícios, preservando a rastreabilidade das fontes. **O material extraído não se torna automaticamente uma atividade validada:** a equipe deve revisar sua precisão estatística, pertinência curricular e direitos de reutilização.
+
+Esse processo deverá alimentar o modelo de domínio e as atividades selecionadas posteriormente pelo motor pedagógico. O modelo adaptativo e a base curricular continuam em desenvolvimento; não devem ser confundidos com funcionalidades plenamente operacionais do protótipo.
+
+## Quem faz o quê? {.seccion}
+
+| Participante | Responsabilidade |
+|---|---|
+| Equipe acadêmica e docentes | Definem o currículo, validam atividades e supervisionam decisões pedagógicas. |
+| Agentes de IA de apoio | Recuperam materiais autorizados, propõem exercícios e auxiliam na avaliação com rubricas e salvaguardas. |
+| Motor pedagógico | Seleciona atividades segundo critérios explícitos e o perfil estimado do estudante. |
+| Estudante | Produz, compara, revisa e desenvolve seu próprio raciocínio. |
+
+**Importante:** a equipe acadêmica insere e revisa os textos e programas das disciplinas. **Os estudantes não enviam documentos para jogar.**
+
+## Disponível agora e em desenvolvimento {.seccion}
+
+| Componente | Estado |
+|---|---|
+| Conceito pedagógico, N1–N4 e taxonomia inicial de erros | Documentado |
+| Protótipo com atividades interpretativas | Experimental; disponibilidade depende da hospedagem |
+| Diagnóstico inicial e perfil multidimensional operacional | Em concepção e desenvolvimento |
+| Conversas sistemáticas de revisão e seleção adaptativa | Em desenvolvimento |
+| Banco curricular assistido por agentes e painéis institucionais | Planejados |
+
+[Explore o protótipo atual →](piloto.qmd) · [Conheça o modelo pedagógico →](pedagogia.qmd)

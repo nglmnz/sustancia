@@ -42,12 +42,15 @@ footer.s4-habitat-footer .s4-capy-small{height:40%;top:43%}
 function init(){
 const scene=document.getElementById('sustancia-wetland');if(!scene)return;
 const english=location.pathname.includes('/en/');
-const base=new URL(english?'../assets/':'assets/',location.href);
+const portuguese=location.pathname.includes('/pt/');
+const basque=location.pathname.includes('/eu/');
+const base=new URL(english||portuguese||basque?'../assets/':'assets/',location.href);
+if(portuguese){scene.setAttribute('aria-label','Área úmida da Sustancia com capivaras caminhando');scene.querySelector('.s4-stage').setAttribute('aria-label','Duas capivaras passeiam e brincam em uma área úmida pixel art com uma rã e uma tartaruga');}
 scene.querySelector('.s4-land').src=new URL('wetland-pixel.jpeg',base).href;
 scene.querySelectorAll('.s4-sprite').forEach(el=>el.style.backgroundImage='url("'+new URL('capybara-walk.jpeg',base).href+'")');
 const footer=document.querySelector('footer.footer');if(footer){footer.classList.add('s4-habitat-footer');footer.prepend(scene);}else document.body.appendChild(scene);
 const button=scene.querySelector('button');const media=matchMedia('(prefers-reduced-motion: reduce)');let paused=media.matches;
-function update(){scene.dataset.paused=String(paused||media.matches);button.setAttribute('aria-pressed',scene.dataset.paused);button.disabled=media.matches;button.textContent=media.matches?(english?'Reduced motion':'Movimiento reducido'):paused?(english?'Resume animation':'Reanudar animación'):(english?'Pause animation':'Pausar animación');}
+function update(){scene.dataset.paused=String(paused||media.matches);button.setAttribute('aria-pressed',scene.dataset.paused);button.disabled=media.matches;button.textContent=media.matches?(portuguese?'Movimento reduzido':english?'Reduced motion':'Movimiento reducido'):paused?(portuguese?'Retomar animação':english?'Resume animation':'Reanudar animación'):(portuguese?'Pausar animação':english?'Pause animation':'Pausar animación');}
 button.addEventListener('click',()=>{paused=!paused;update()});media.addEventListener('change',()=>{paused=media.matches;update()});update();
 if('IntersectionObserver'in window)new IntersectionObserver(entries=>{scene.dataset.away=String(!entries[0].isIntersecting)},{rootMargin:'80px'}).observe(scene);
 }

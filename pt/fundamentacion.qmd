@@ -1,0 +1,167 @@
+---
+title: "Fundamentação teórica"
+pagetitle: "Fundamentação — Sustancia"
+lang: pt-BR
+---
+
+::: {.hero}
+<div class="eyebrow">Fundamentação teórica</div>
+
+# A interpretação como <em>conhecimento que não pode ser delegado</em>
+
+<p class="hero-sub">A Sustancia não é apenas um aplicativo de exercícios com IA. Parte de uma hipótese sociológica: se a terceirização cognitiva pode enfraquecer a acumulação pessoal de conhecimentos e habilidades, o desenho da aprendizagem assistida por IA — quem produz e quem avalia — é uma questão de organização da aprendizagem, não apenas da tecnologia utilizada.</p>
+:::
+
+## O problema: uma conversão inversa {.seccion}
+
+<span class="num-seccion">I — O diagnóstico</span>
+
+Na concepção de Bourdieu, o capital cultural incorporado possui uma característica fundamental: **exige investimento pessoal de tempo**. Ninguém pode incorporar em nome de outra pessoa a capacidade de sustentar a atenção, organizar um argumento ou interpretar um resultado. A IA generativa pode parecer oferecer uma saída desse esforço individual.
+
+Terceirizar a escrita, a síntese ou a interpretação de evidências não é, portanto, necessariamente um atalho neutro. O projeto propõe o conceito de **conversão inversa do capital**: aliviar o esforço no presente pode comprometer a acumulação futura de conhecimentos e habilidades incorporados. Trata-se de uma interpretação teórica e questão de pesquisa, não de um efeito causal estabelecido de determinado uso da IA.
+
+O estudo empírico que motivou a Sustancia examinou o habitus tecnológico e a saúde mental de 276 universitários ingressantes. Duas distinções orientam nosso desenho:
+
+- **Os padrões de uso importam, não apenas o tempo de exposição.** Nos modelos examinados, o tempo de tela não apresentou a mesma associação que o uso compulsivo. Essas associações não estabelecem causalidade. A qualidade da relação com a tecnologia faz parte da questão.
+- **A delegação varia.** Padrões fortemente delegativos não são universais. Um risco potencial à aprendizagem não deve ser tratado como resultado inevitável; o desenho educacional pode fazer diferença.
+
+## Duas formas de desenhar a aprendizagem assistida por IA {.seccion}
+
+<span class="num-seccion">II — Uma escolha de desenho</span>
+
+A IA pode desempenhar papéis muito diferentes em uma atividade de aprendizagem. Compare dois arranjos típico-ideais e considere quem realiza o trabalho intelectual.
+
+```{=html}
+<div class="diagrama">
+  <div class="modos" role="group" aria-label="Compare arquiteturas de aprendizagem">
+    <button class="modo activo-del" id="btn-del" type="button">▸ Arquitetura delegativa</button>
+    <button class="modo" id="btn-inc" type="button">▸ Arquitetura incorporativa</button>
+  </div>
+  <svg viewBox="0 0 700 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Dois modelos de aprendizagem assistida por IA">
+    <rect x="30" y="100" width="180" height="100" rx="8" fill="#FFFFFF" stroke="#14161A" stroke-width="1.5"/>
+    <text x="120" y="145" text-anchor="middle" font-family="Spectral,serif" font-weight="700" font-size="16" fill="#14161A">Estudante</text>
+    <text x="120" y="168" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="10" fill="#8A8F98">tempo + atenção</text>
+    <rect x="490" y="100" width="180" height="100" rx="8" fill="#FFFFFF" stroke="#14161A" stroke-width="1.5"/>
+    <text x="580" y="145" text-anchor="middle" font-family="Spectral,serif" font-weight="700" font-size="16" fill="#14161A">Modelo de IA</text>
+    <text x="580" y="168" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="10" fill="#8A8F98">capacidade de geração</text>
+    <g class="flujo-del" id="fx-del">
+      <path d="M 490 125 C 400 90, 300 90, 215 122" stroke="#C8341F" stroke-width="3" fill="none" marker-end="url(#pR)"/>
+      <text x="350" y="82" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="10" fill="#C8341F">IA produz a interpretação</text>
+      <path d="M 215 178 C 300 212, 400 212, 485 180" stroke="#C8341F" stroke-width="1.6" stroke-dasharray="5 4" fill="none" marker-end="url(#pR)"/>
+      <text x="350" y="232" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="10" fill="#C8341F">Estudante aprova ou repassa</text>
+      <text x="350" y="272" text-anchor="middle" font-family="Spectral,serif" font-style="italic" font-size="13" fill="#7E1F12">possível perda de prática pessoal</text>
+    </g>
+    <g class="flujo-inc" id="fx-inc" opacity="0.10">
+      <path d="M 215 125 C 300 90, 400 90, 485 122" stroke="#223A8F" stroke-width="3" fill="none" marker-end="url(#pA)"/>
+      <text x="350" y="82" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="10" fill="#223A8F">Estudante produz a interpretação</text>
+      <path d="M 485 178 C 400 212, 300 212, 220 180" stroke="#223A8F" stroke-width="1.6" stroke-dasharray="5 4" fill="none" marker-end="url(#pA)"/>
+      <text x="350" y="232" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="10" fill="#223A8F">IA oferece feedback com rubrica</text>
+      <text x="350" y="272" text-anchor="middle" font-family="Spectral,serif" font-style="italic" font-size="13" fill="#16265F">esforço permanece com o estudante</text>
+    </g>
+    <defs>
+      <marker id="pA" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#223A8F"/></marker>
+      <marker id="pR" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#C8341F"/></marker>
+    </defs>
+  </svg>
+  <div class="leyenda" id="leyenda">
+    <span class="tag rojo">Arquitetura delegativa</span>
+    A IA produz a interpretação e o estudante principalmente a recebe ou aceita. Nesse tipo ideal, a oportunidade de praticar a construção de um argumento pode ser reduzida.
+  </div>
+</div>
+<script>
+(function(){
+  var legend=document.getElementById('leyenda');
+  var fxInc=document.getElementById('fx-inc'),fxDel=document.getElementById('fx-del');
+  var bInc=document.getElementById('btn-inc'),bDel=document.getElementById('btn-del');
+  if(!bInc||!bDel||!legend)return;
+  bDel.addEventListener('click',function(){
+    fxDel.setAttribute('opacity','1');fxInc.setAttribute('opacity','0.10');
+    bDel.className='modo activo-del';bInc.className='modo';
+    legend.innerHTML='<span class="tag rojo">Arquitetura delegativa</span> A IA produz a interpretação, enquanto o estudante sobretudo aceita o resultado. As oportunidades de praticar a construção de um argumento podem diminuir.';
+  });
+  bInc.addEventListener('click',function(){
+    fxInc.setAttribute('opacity','1');fxDel.setAttribute('opacity','0.10');
+    bInc.className='modo activo-inc';bDel.className='modo';
+    legend.innerHTML='<span class="tag azul">Arquitetura incorporativa</span> O estudante formula uma interpretação; a IA pode avaliá-la com rubricas explícitas, identificar erros e apresentar perguntas orientadoras. <strong>A Sustancia busca priorizar esse segundo tipo de interação.</strong>';
+  });
+})();
+</script>
+```
+
+A Sustancia prioriza uma arquitetura de aprendizagem incorporativa: estudantes criam interpretações e usam o feedback para revisá-las. O protótipo experimental enfatiza respostas escritas e avaliação formativa; a revisão recursiva sistemática e a adaptação multidimensional ainda precisam ser implementadas e avaliadas.
+
+## A interpretação substantiva como conhecimento incorporado {.seccion}
+
+<span class="num-seccion">III — O que a aprendizagem envolve</span>
+
+A capacidade de interpretar profundamente um resultado estatístico pode ser compreendida como capital cultural incorporado: desenvolve-se pela prática e não pode ser simplesmente transferida por delegação. À medida que gerar análises se torna mais fácil, **saber o que os resultados significam — e o que não se pode inferir deles — torna-se especialmente valioso**.
+
+<div class="cita-marco">A Sustancia propõe uma forma diferente de valorizar a aprendizagem: mais reconhecimento pelo raciocínio significativo do que pela velocidade. A pontuação do jogo inicial recompensa a interpretação substantiva mais do que a simples leitura correta de uma tabela. Em vez de maximizar a rapidez, o desenho busca valorizar o tempo necessário para compreender.</div>
+
+O tratamento dos erros segue uma lógica semelhante. Na concepção original do jogo, um erro pode desbloquear uma entrada explicativa em um catálogo de erros. Um erro compreendido passa a integrar o que o estudante aprende, em vez de ser apenas uma penalidade.
+
+## Um fundamento epistemológico {.seccion}
+
+<span class="num-seccion">IV — Simondon</span>
+
+Gilbert Simondon oferece uma importante inspiração filosófica para N4, a interpretação crítico-reflexiva. Uma relação não alienada com um objeto técnico significa mais do que operá-lo: envolve também **compreender seu funcionamento interno**. Na estatística, significa perguntar por que um método foi escolhido, quais pressupostos carrega, como um modelo transforma dados e o que o desenho da pesquisa não permite afirmar.
+
+Nesse sentido, a Sustancia pretende ser um complemento pedagógico, não um substituto da atividade intelectual do estudante. O objetivo não é simplesmente obter uma interpretação, mas desenvolver a capacidade de se tornar intérprete.
+
+## Três fundamentos, um desenho {.seccion}
+
+<span class="num-seccion">V — Uma síntese</span>
+
+Passe o cursor sobre cada cartão ou selecione-o com o teclado ou toque para ver como um fundamento teórico pode orientar o jogo.
+
+```{=html}
+<div class="flip-grid">
+  <div class="flip-card flip-card--deep" tabindex="0" role="button" aria-label="Fundamento sociológico, ative para ver detalhes">
+    <div class="flip-inner">
+      <div class="flip-front"><div class="flip-label">Fundamento sociológico</div><div class="flip-titulo">Bourdieu</div><div class="flip-autor">Teoria das formas de capital</div><div class="flip-hint">→ passe o cursor ou selecione para ler mais</div></div>
+      <div class="flip-back"><div class="flip-aporta">Contribuição</div><div class="flip-texto">Por que o esforço intelectual pessoal importa e por que os papéis da IA e dos estudantes constituem uma questão sociológica.</div><div class="flip-traduce">Uma arquitetura que prioriza a produção de conhecimento pelo próprio estudante.</div></div>
+    </div>
+  </div>
+  <div class="flip-card" tabindex="0" role="button" aria-label="Fundamento epistemológico, ative para ver detalhes">
+    <div class="flip-inner">
+      <div class="flip-front"><div class="flip-label">Fundamento epistemológico</div><div class="flip-titulo">Simondon</div><div class="flip-autor">Objetos técnicos e seu modo de existência</div><div class="flip-hint">→ passe o cursor ou selecione para ler mais</div></div>
+      <div class="flip-back"><div class="flip-aporta">Contribuição</div><div class="flip-texto">Um horizonte de compreensão dos processos técnicos por dentro, em vez de usar métodos como caixas-pretas.</div><div class="flip-traduce">Interpretação crítica N4, incluindo pressupostos e limitações metodológicas.</div></div>
+    </div>
+  </div>
+  <div class="flip-card" tabindex="0" role="button" aria-label="Fundamento pedagógico, ative para ver detalhes">
+    <div class="flip-inner">
+      <div class="flip-front"><div class="flip-label">Fundamento pedagógico</div><div class="flip-titulo">Curcio · Shaughnessy · Garfield</div><div class="flip-autor">Educação estatística</div><div class="flip-hint">→ passe o cursor ou selecione para ler mais</div></div>
+      <div class="flip-back"><div class="flip-aporta">Contribuição</div><div class="flip-texto">Pesquisa sobre como estudantes leem, interpretam e raciocinam com dados.</div><div class="flip-traduce">Inspiração para N1–N4, rubricas de atividades e feedback formativo; a escala específica exige validação.</div></div>
+    </div>
+  </div>
+</div>
+<script>
+(function(){
+  document.querySelectorAll('.flip-card').forEach(function(card){
+    card.addEventListener('click',function(){card.classList.toggle('flipped');});
+    card.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();card.classList.toggle('flipped');}});
+  });
+})();
+</script>
+```
+
+## Referências {.seccion}
+
+- Bourdieu, P. (1987 [1979]). The three states of cultural capital. *Sociológica*, 2(5).
+- Bourdieu, P., & Wacquant, L. (2005 [1992]). *An Invitation to Reflexive Sociology*.
+- Curcio, F. (1987). Comprehension of mathematical relationships expressed in graphs. *JRME*, 18(5).
+- Garfield, J., & Ben-Zvi, D. (2008). *Developing Students' Statistical Reasoning*. Springer.
+- Ignatow, G., & Robinson, L. (2017). Pierre Bourdieu: theorizing the digital. *Information, Communication & Society*, 20(7).
+- Shaughnessy, J. M. (2007). Research on statistics learning and reasoning. In *Second Handbook of Research on Mathematics Teaching and Learning*.
+- Simondon, G. (2007 [1958]). *On the Mode of Existence of Technical Objects*.
+- Zuboff, S. (2020). *The Age of Surveillance Capitalism*.
+
+## Dos fundamentos à aprendizagem adaptativa {.seccion}
+
+O desenho amplia a profundidade interpretativa N1–N4 com um **modelo multidimensional de domínio** que distingue conceitos, operações estatísticas, erros recorrentes, pré-requisitos e mudanças na trajetória de aprendizagem. A profundidade interpretativa é uma dimensão do raciocínio estatístico, não o construto inteiro.
+
+O ciclo proposto — **resposta inicial → feedback → resposta revisada → novas evidências** — pode permitir que pesquisadores observem o trabalho intelectual dos estudantes ao reconsiderarem uma explicação. Não se pode presumir que o feedback melhore automaticamente a aprendizagem: essas hipóteses precisam ser testadas.
+
+As atividades vinculadas ao currículo derivam de fontes revisadas pela equipe humana. A IA pode ajudar na descoberta, extração, classificação e avaliação, mas a progressão pedagógica e a aprovação curricular permanecem explícitas e sob supervisão humana.
+
+[Explore o modelo pedagógico →](pedagogia.qmd) · [Veja como funciona →](como-funciona.qmd)

@@ -1,0 +1,50 @@
+---
+title: "Sustancia para universidades"
+description: "Aplicações potenciais da aprendizagem estatística adaptativa no ensino superior e na pesquisa educacional."
+lang: pt-BR
+toc: true
+---
+
+::: {.hero}
+<div class="eyebrow">Parcerias acadêmicas · aplicações propostas</div>
+
+# Uma ferramenta para <em>aprender, ensinar e pesquisar</em>
+
+<p class="hero-sub">A Sustancia foi concebida para complementar o ensino universitário de estatística. O primeiro domínio curricular é a estatística introdutória, com possíveis aplicações nas ciências sociais, da saúde e nas engenharias.</p>
+:::
+
+## Alinhamento curricular {.seccion}
+
+O modelo segue objetivos explícitos de aprendizagem e conteúdos das disciplinas, em vez de uma sequência arbitrária gerada por IA. Seu desenho inicial parte de um programa de estatística introdutória de 2022, com conceitos fundamentais, dados categóricos e quantitativos, distribuição normal e introdução à inferência. Cada implementação institucional exigirá a revisão do currículo correspondente.
+
+<div class="v2-pill-grid"><span>I · Fundamentos</span><span>II · Dados categóricos</span><span>III · Dados quantitativos</span><span>IV · Distribuição normal</span><span>V · Introdução à inferência</span></div>
+
+## Três perspectivas complementares {.seccion}
+
+<div class="v2-card-grid">
+<article class="v2-card"><span class="v2-kicker">ESTUDANTE</span><h3>Compreender a própria aprendizagem</h3><p>Explorar pontos fortes, dificuldades e progresso em conceitos e operações estatísticas, sem se reduzir a uma nota única.</p></article>
+<article class="v2-card"><span class="v2-kicker">DOCENTE</span><h3>Apoiar a aprendizagem</h3><p>Identificar equívocos recorrentes e conteúdos que precisam de reforço, acompanhar o progresso da turma e revisar atividades propostas.</p></article>
+<article class="v2-card"><span class="v2-kicker">INSTITUIÇÃO</span><h3>Melhoria contínua</h3><p>Estudar indicadores agregados por coorte, disciplina ou curso, investigar trajetórias e orientar o apoio educacional.</p></article>
+</div>
+
+## O que a Sustancia poderia oferecer? {.seccion}
+
+- **Diagnóstico inicial:** aproximação baseada em evidências do ponto de partida matemático e estatístico de cada estudante.
+- **Prática contextualizada:** exercícios com dados e problemas pertinentes a diferentes disciplinas.
+- **Aprendizagem recursiva:** primeira resposta, feedback, revisão e novas evidências.
+- **Rastreabilidade curricular:** atividades vinculadas a conceitos, operações e fontes revisadas.
+- **Pesquisa educacional:** possíveis análises longitudinais do raciocínio estatístico.
+
+São **objetivos de desenvolvimento**, não funcionalidades já implantadas nem resultados de impacto demonstrados.
+
+## Supervisão e acesso aos dados {.seccion}
+
+O acesso deve refletir responsabilidades: estudantes aos próprios perfis, docentes às informações pertinentes à disciplina e instituições aos indicadores agregados. Permissões, base legal, minimização de dados, retenção e salvaguardas devem ser definidas antes da implantação institucional.
+
+A IA pode apoiar a descoberta e revisão de conteúdos, mas os educadores continuam responsáveis pelas decisões curriculares e aprovação final das atividades.
+
+## Desenvolvimento e colaboração {.seccion}
+
+A Sustancia está em pesquisa e desenvolvimento. O objetivo é avançar do protótipo existente para um piloto que permita avaliar a viabilidade técnica, a adequação pedagógica e, finalmente, evidências de aprendizagem.
+
+[Conheça a equipe →](equipo.qmd) · [Veja a trajetória do estudante →](como-funciona.qmd)

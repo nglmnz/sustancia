@@ -95,9 +95,9 @@
       panel.replaceChildren();
       var h = document.createElement("h3"); h.textContent = item.title;
       var p = document.createElement("p"); p.textContent = item.summary;
-      var strong = document.createElement("strong"); strong.textContent = isBasque ? "Adibidea" : (isEnglish ? "Example" : "Ejemplo");
+      var strong = document.createElement("strong"); strong.textContent = isPortuguese ? "Exemplo" : isBasque ? "Adibidea" : (isEnglish ? "Example" : "Ejemplo");
       var example = document.createElement("p"); example.textContent = item.example;
-      var ev = document.createElement("p"); ev.className = "s3-dim-evidence"; ev.textContent = (isBasque ? "Beha daitekeen ebidentzia: " : isEnglish ? "Observable evidence: " : "Evidencia observable: ") + item.evidence;
+      var ev = document.createElement("p"); ev.className = "s3-dim-evidence"; ev.textContent = (isPortuguese ? "Evidência observável: " : isBasque ? "Beha daitekeen ebidentzia: " : isEnglish ? "Observable evidence: " : "Evidencia observable: ") + item.evidence;
       panel.append(h,p,strong,example,ev);
     }
     tabs.forEach(function (button) { button.addEventListener("click", function () { choose(button.getAttribute("data-s3-dim")); }); });
@@ -164,7 +164,7 @@
       var data=PROFILES[profile],values=data[moment];
       title.textContent=data.name;
       desc.textContent=data.intro;
-      next.textContent=(moment==="t0"?(isBasque?"Proposatutako hurrengo erronka (hipotetikoa): ":isEnglish?"Suggested next challenge (hypothetical): ":"Siguiente desafío sugerido (hipotético): "):(isBasque?"Ikaskuntza-ibilbide ilustratiboa: ":isEnglish?"Illustrative learning trajectory: ":"Trayectoria ilustrativa: "))+data.next;
+      next.textContent=(moment==="t0"?(isPortuguese?"Próximo desafio sugerido (hipotético): ":isBasque?"Proposatutako hurrengo erronka (hipotetikoa): ":isEnglish?"Suggested next challenge (hypothetical): ":"Siguiente desafío sugerido (hipotético): "):(isPortuguese?"Trajetória de aprendizagem ilustrativa: ":isBasque?"Ikaskuntza-ibilbide ilustratiboa: ":isEnglish?"Illustrative learning trajectory: ":"Trayectoria ilustrativa: "))+data.next;
       drawRadar(svg,values);
       bars.replaceChildren();
       values.forEach(function(value,i){
@@ -226,6 +226,7 @@
   ];
 
   // Content is localized at the data layer. The interaction logic remains shared.
+  var isPortuguese = /\/pt\/(?:[^/]+)?$/.test(window.location.pathname);
   var isEnglish = /\/en\/(?:[^/]+)?$/.test(window.location.pathname);
   var isBasque = /\/eu\/(?:[^/]+)?$/.test(window.location.pathname);
   if (isEnglish) {
@@ -387,6 +388,36 @@
     ];
   }
 
+
+  if (isPortuguese) {
+    DIMENSIONS = {
+      conceptos:{title:"Conceitos estatísticos",summary:"O que o estudante sabe sobre variáveis, medidas, distribuições, amostragem e probabilidade?",example:"Pode compreender a média, mas confundi-la com a mediana na presença de valores extremos.",evidence:"Respostas vinculadas a cada conceito. Não avaliado não equivale a baixo domínio."},
+      operaciones:{title:"Operações estatísticas",summary:"O que o estudante consegue fazer: reconhecer, descrever, calcular, comparar, interpretar, contextualizar, criticar ou transferir?",example:"Dois estudantes calculam corretamente uma proporção, mas só um explica seu significado em saúde.",evidence:"Procedimentos e justificativas observados em diferentes atividades."},
+      profundidad:{title:"Profundidade interpretativa N1–N4",summary:"N1: leitura técnica. N2: interpretação estatística. N3: interpretação substantiva. N4: exame crítico dos pressupostos e limites.",example:"Uma resposta N1 identifica a porcentagem; uma N3 a relaciona ao fenômeno estudado.",evidence:"Rubricas específicas da atividade. Este eixo não substitui as demais dimensões."},
+      errores:{title:"Erros recorrentes",summary:"Padrões de equívocos que orientam novas oportunidades de aprendizagem, não rótulos permanentes.",example:"Confundir associação com causalidade ou comparar contagens sem examinar denominadores.",evidence:"Registro de erros, contexto, recorrência e eventual correção."},
+      requisitos:{title:"Pré-requisitos conceituais",summary:"Conhecimentos prévios necessários para enfrentar uma nova questão. Interpretar porcentagens exige compreender proporções e grupos de referência.",example:"Antes de comparar taxas regionais, verifique a população representada por cada denominador.",evidence:"Mapa curricular e desempenho anterior, com relações revisadas por educadores."},
+      trayectoria:{title:"Trajetória de aprendizagem e revisão",summary:"Mudanças entre respostas iniciais, feedback e respostas revisadas.",example:"Um estudante reconhece um pressuposto omitido e reformula o argumento sem receber a resposta pronta.",evidence:"Sequências de tentativas. Uma revisão isolada não comprova habilidade estável nem mede resiliência."}
+    };
+    NAMES = ["Reconhecer","Calcular","Comparar","Interpretar","Contextualizar","Criticar","Transferir"];
+    PROFILES = {
+      a:{name:"Perfil A · cálculo mais sólido",intro:"Domina procedimentos, mas ainda desenvolve interpretação contextualizada e transferência.",t0:[88,91,67,58,39,33,24],t2:[90,91,74,71,64,52,48],next:"Experimente uma tarefa que exija contextualizar e transferir, em vez de repetir outro cálculo."},
+      b:{name:"Perfil B · interpretação mais sólida",intro:"A interpretação contextual e crítica é relativamente forte; o cálculo precisa de mais prática.",t0:[72,43,65,79,82,74,69],t2:[78,53,71,81,83,77,72],next:"Reforce cálculo e verificação técnica aproveitando as habilidades interpretativas."}
+    };
+    EXAMPLES = {
+      ingresos:{category:"Ciências sociais · medidas de tendência central",name:"Renda e valores extremos",question:"Em um município, a renda média é muito superior à mediana. O que isso pode significar?",initial:"A maioria das pessoas ganha a renda média, pois ela representa o salário típico.",feedback:"Uma média alta implica que a maioria ganha esse valor? E se poucas pessoas tiverem rendas excepcionalmente altas?",revision:"Não necessariamente. Alguns valores extremos podem elevar a média; a mediana pode representar melhor o centro da distribuição.",evidence:"Interpretação de média e mediana; reconhecimento de valores extremos; revisão de uma generalização. Um próximo passo seria transferir a ideia a outra distribuição."},
+      salud:{category:"Saúde · proporções",name:"Contagens e denominadores",question:"O centro A registra sintomas em 20 de 80 pacientes; o centro B, em 20 de 200. As proporções observadas são iguais?",initial:"Sim, pois ambos têm 20 pacientes com sintomas.",feedback:"Você está comparando contagens ou proporções? Quantos pacientes há em cada centro?",revision:"Não. No centro A, 20/80 = 25%; no B, 20/200 = 10%. As contagens são iguais, mas as proporções diferem.",evidence:"Cálculo e interpretação de porcentagens; comparação de denominadores; revisão de uma conclusão."},
+      encuestas:{category:"Métodos de pesquisa · amostragem",name:"Podemos generalizar?",question:"Uma pesquisa voluntária com 120 estudantes de uma universidade afirma o que pensam os jovens chilenos. A conclusão é justificada?",initial:"Sim. Com 120 participantes, a pesquisa reflete a opinião dos jovens chilenos.",feedback:"Quem teve oportunidade de responder? Há evidências de que representam os jovens do país?",revision:"Não apenas com essas evidências. Sem examinar a amostragem, não podemos generalizar além do grupo; a autoseleção pode introduzir viés.",evidence:"Compreensão de população e amostra; crítica à generalização e aos pressupostos de representatividade."},
+      ingenieria:{category:"Engenharia · variabilidade",name:"A média não basta",question:"Duas linhas produzem peças com média de 10 cm. A primeira varia de 9,9 a 10,1 cm e a segunda de 9 a 11 cm. São equivalentes?",initial:"Sim, ambas têm média de 10 cm.",feedback:"Como a variabilidade difere? O centro basta para avaliar a consistência da produção?",revision:"Não. As médias são iguais, mas a segunda linha varia muito mais e pode não respeitar as tolerâncias de qualidade.",evidence:"Comparação de distribuições; interpretação da variabilidade; transferência ao controle de qualidade."}
+    };
+    STAGES = [
+      {key:"question",title:"01 · Desafio",role:"Desafio de aprendizagem"},
+      {key:"initial",title:"02 · Primeira resposta",role:"Primeira resposta do estudante"},
+      {key:"feedback",title:"03 · Feedback",role:"Pergunta orientadora do sistema"},
+      {key:"revision",title:"04 · Revisão",role:"Resposta revisada do estudante"},
+      {key:"evidence",title:"05 · Evidências",role:"O que o sistema poderia observar"}
+    ];
+  }
+
   function initScenarios() {
     document.querySelectorAll("[data-s3-examples]").forEach(function(root){
       var choices=Array.from(root.querySelectorAll("[data-s3-example]"));
@@ -402,7 +433,7 @@
         heading.textContent=e.name+" · "+e.category;
         role.textContent=s.role;
         text.textContent=e[s.key];
-        if(counter)counter.textContent=(stage+1)+(isBasque?" / ":isEnglish?" of ":" de ")+STAGES.length+(isBasque?" · adibide simulatua":isEnglish?" · simulated example":" · ejemplo simulado");
+        if(counter)counter.textContent=(stage+1)+(isBasque?" / ":isEnglish?" of ":" de ")+STAGES.length+(isPortuguese?" · exemplo simulado":isBasque?" · adibide simulatua":isEnglish?" · simulated example":" · ejemplo simulado");
         choices.forEach(function(b){var active=b.getAttribute("data-s3-example")===scenario;b.classList.toggle("s3-selected",active);b.setAttribute("aria-pressed",String(active));});
         steps.forEach(function(b){var active=Number(b.getAttribute("data-s3-stage"))===stage;b.classList.toggle("s3-selected",active);b.setAttribute("aria-pressed",String(active));});
       }

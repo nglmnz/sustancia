@@ -1,0 +1,167 @@
+---
+title: "Modelo pedagógico"
+description: "Operações estatísticas, profundidade interpretativa e perfil multidimensional de domínio proposto pela Sustancia."
+lang: pt-BR
+toc: true
+---
+
+::: {.hero}
+<div class="eyebrow">Arquitetura pedagógica · desenho em evolução</div>
+
+# Cada estudante parte de um <em>lugar diferente</em>
+
+<p class="hero-sub">Saber se uma resposta está certa ou errada não basta. A Sustancia procura compreender os conceitos mobilizados, as operações estatísticas que o estudante consegue realizar, como interpreta resultados e o que consegue revisar após o feedback.</p>
+:::
+
+## O perfil de domínio {.seccion}
+
+Um estudante pode calcular corretamente uma média, mas ter dificuldade para explicar seu significado. Outro pode interpretar uma distribuição de modo convincente, mas precisar de ajuda para calcular o desvio padrão. Uma nota única ocultaria essas diferenças.
+
+Propomos um **perfil multidimensional de domínio**: uma estimativa em evolução, baseada em evidências de habilidades específicas. **Não é uma nota nem um diagnóstico psicológico.**
+
+```{=html}
+<div class="s3-mastery" data-s3-mastery>
+  <div class="s3-mastery-header">
+    <div><span class="v2-kicker">EXPLORADOR INTERATIVO · DADOS SIMULADOS</span><h3>Um perfil não é uma nota</h3><p>Compare dois estudantes fictícios e dois momentos hipotéticos de seu desenvolvimento.</p></div>
+    <div class="s3-choice-group" role="group" aria-label="Escolha um perfil">
+      <button type="button" class="s3-selected" data-s3-profile="a" aria-pressed="true">Perfil A</button>
+      <button type="button" data-s3-profile="b" aria-pressed="false">Perfil B</button>
+    </div>
+  </div>
+  <div class="s3-time-group" role="group" aria-label="Escolha um momento simulado">
+    <button type="button" class="s3-selected" data-s3-moment="t0" aria-pressed="true">Ponto de partida (t0)</button>
+    <button type="button" data-s3-moment="t2" aria-pressed="false">Após a prática (t2 hipotético)</button>
+  </div>
+  <div class="s3-profile-main">
+    <div class="s3-radar-pane"><svg data-s3-radar class="s3-radar" viewBox="0 0 520 395" role="img" aria-label="Perfil multidimensional de domínio simulado"></svg></div>
+    <div class="s3-profile-detail">
+      <h4 data-s3-profile-title>Perfil A · cálculo mais sólido</h4>
+      <p data-s3-profile-description>Domina procedimentos, mas ainda desenvolve interpretação contextualizada e transferência.</p>
+      <div class="s3-mini-bars" data-s3-bars aria-label="Valores simulados de operações estatísticas"></div>
+      <p class="s3-next-activity" data-s3-next>Próximo desafio hipotético: contextualizar e transferir.</p>
+    </div>
+  </div>
+  <p class="s3-data-warning"><strong>Simulação, não medição:</strong> todos os valores e mudanças são fictícios. Não constituem uma avaliação calibrada nem implicam que o feedback melhora automaticamente o domínio.</p>
+</div>
+```
+
+### Explore cada dimensão
+
+Escolha uma dimensão para ver **o que ela descreve, um exemplo e as evidências necessárias para avaliá-la**. As dimensões estão conectadas, mas não se substituem.
+
+```{=html}
+<div class="s3-dimensions" data-s3-dimensions>
+  <div class="s3-dim-selector" role="group" aria-label="Explore as dimensões do domínio">
+    <button type="button" class="s3-selected" data-s3-dim="conceptos" aria-pressed="true"><span>01</span>Conceitos</button>
+<button type="button" data-s3-dim="operaciones" aria-pressed="false"><span>02</span>Operações</button>
+<button type="button" data-s3-dim="profundidad" aria-pressed="false"><span>03</span>N1–N4</button>
+<button type="button" data-s3-dim="errores" aria-pressed="false"><span>04</span>Erros</button>
+<button type="button" data-s3-dim="requisitos" aria-pressed="false"><span>05</span>Pré-requisitos</button>
+<button type="button" data-s3-dim="trayectoria" aria-pressed="false"><span>06</span>Trajetória</button>
+  </div>
+  <section class="s3-dim-panel" data-s3-dim-panel aria-live="polite">
+    <h3>Conceitos estatísticos</h3><p>Conhecimento de variáveis, medidas, distribuições, amostragem e probabilidade.</p>
+  </section>
+</div>
+```
+
+O sistema deve distinguir **domínio estimado, evidências disponíveis e informações ainda não observadas**. Um valor ausente não equivale a zero nem a uma dificuldade demonstrada.
+
+## O laboratório de operações estatísticas {.seccion}
+
+A estatística não é uma habilidade única. Propomos oito famílias de operações que podem se combinar em uma atividade de aprendizagem.
+
+| Operação | O que o estudante faz |
+|---|---|
+| Reconhecer | Identifica variáveis, unidades de análise, populações e amostras. |
+| Descrever | Caracteriza uma distribuição ou padrão de dados. |
+| Calcular | Obtém medidas e resultados com métodos adequados. |
+| Comparar | Contrasta grupos, medidas e indicadores. |
+| Interpretar | Explica o significado de um resultado estatístico. |
+| Contextualizar | Conecta resultados ao fenômeno substantivo e ao contexto. |
+| Criticar | Examina pressupostos, limitações e explicações alternativas. |
+| Transferir | Aplica um princípio aprendido em outra situação. |
+
+**Considere a média:** calculá-la é apenas uma tarefa. Podemos perguntar o que representa, quando pode induzir ao erro, como difere da mediana, o que ocorre ao remover valores extremos ou quais conclusões não permite. Essas operações não são uma hierarquia rígida nem categorias mutuamente excludentes.
+
+## Profundidade interpretativa: N1–N4 {.seccion}
+
+A progressão original N1–N4 continua na Sustancia, mas é **uma dimensão do perfil de domínio**, não o modelo inteiro.
+
+| Nível | Pergunta orientadora |
+|---|---|
+| **N1 · Leitura técnica** | O que aparece nos dados, tabela ou gráfico? |
+| **N2 · Interpretação estatística** | Qual relação, magnitude ou diferença é expressa? |
+| **N3 · Interpretação substantiva** | O que isso significa para o fenômeno estudado? |
+| **N4 · Leitura crítica e reflexiva** | Quais pressupostos e limitações condicionam a conclusão? |
+
+Esses níveis se inspiram em estudos de leitura de representações e raciocínio estatístico (Curcio, Shaughnessy, Garfield e Ben-Zvi). **O modelo específico da Sustancia ainda requer validação**; não é uma escala universalmente validada. Pontos do jogo atual não representam porcentagens de domínio.
+
+## Aprender também significa revisar {.seccion}
+
+**O ciclo de feedback se torna mais claro quando visto em ação.** Escolha um contexto e percorra desafio, primeira resposta, feedback orientador, resposta revisada e novas evidências.
+
+```{=html}
+<div class="s3-examples" data-s3-examples>
+  <div class="s3-examples-top"><span class="v2-kicker">LABORATÓRIO · QUATRO CONTEXTOS</span><span class="s3-example-counter" data-s3-example-counter>1 de 5 · exemplo simulado</span></div>
+  <div class="s3-example-choices" role="group" aria-label="Escolha um contexto estatístico">
+    <button type="button" data-s3-example="ingresos" aria-pressed="true">Renda</button>
+    <button type="button" data-s3-example="salud" aria-pressed="false">Saúde</button>
+    <button type="button" data-s3-example="encuestas" aria-pressed="false">Pesquisas</button>
+    <button type="button" data-s3-example="ingenieria" aria-pressed="false">Engenharia</button>
+  </div>
+  <div class="s3-example-timeline" role="group" aria-label="Explore o ciclo de aprendizagem">
+    <button type="button" data-s3-stage="0" aria-pressed="true">1. Desafio</button>
+<button type="button" data-s3-stage="1" aria-pressed="false">2. Resposta</button>
+<button type="button" data-s3-stage="2" aria-pressed="false">3. Feedback</button>
+<button type="button" data-s3-stage="3" aria-pressed="false">4. Revisão</button>
+<button type="button" data-s3-stage="4" aria-pressed="false">5. Evidências</button>
+  </div>
+  <div class="s3-example-panel" aria-live="polite">
+    <span class="v2-kicker" data-s3-example-role>Desafio de aprendizagem</span>
+    <h3 data-s3-example-heading>Renda e valores extremos · Ciências sociais</h3>
+    <p data-s3-example-text>Em um município, a renda média é muito superior à mediana. O que isso pode significar?</p>
+    <button type="button" class="s3-next" data-s3-example-next>Veja a próxima etapa →</button>
+  </div>
+  <p class="v2-small">Demonstrações hipotéticas, não conversas reais de estudantes nem evidências de eficácia. Os estudantes elaboram as próprias respostas; a IA não realiza esse trabalho por eles.</p>
+</div>
+```
+
+### Conversas epistemológicas
+
+Fontes e representações estatísticas podem se transformar em material de diálogo. Em vez de entregar respostas, o sistema convida estudantes a examinar suas próprias afirmações.
+
+```{=html}
+<div class="s3-epistemic">
+  <details><summary><strong>Fonte e problema</strong><span>O que o texto ou gráfico afirma?</span></summary><p>Identifique a afirmação, a fonte e o problema que procura abordar. A equipe acadêmica revisa os materiais das atividades.</p></details>
+  <details><summary><strong>Posição</strong><span>Qual é sua interpretação?</span></summary><p>O estudante assume uma posição e explica, com suas palavras, por que parece razoável.</p></details>
+  <details><summary><strong>Contraste</strong><span>Que evidência poderia mudar sua opinião?</span></summary><p>Um contraexemplo, divergência de medição, pressuposto omitido ou limitação desafia a explicação inicial.</p></details>
+  <details><summary><strong>Transferência</strong><span>O princípio vale em outro contexto?</span></summary><p>Explore o conceito na saúde, pesquisas, produção industrial ou indicadores sociais.</p></details>
+  <details><summary><strong>Aplicação e revisão</strong><span>Como você reescreveria a resposta?</span></summary><p>O estudante cria outra interpretação. O sistema pode registrar mudanças, erros persistentes e possíveis próximos passos.</p></details>
+</div>
+```
+
+O uso do feedback pode ser estudado como **qualidade observável da revisão**. Não inferimos frustração, resiliência ou traços psicológicos de uma única tentativa.
+
+## Erros como oportunidades de aprendizagem {.seccion}
+
+Um erro pode orientar a próxima pergunta, em vez de apenas reduzir uma pontuação. A taxonomia inicial inclui inferência causal injustificada, generalização excessiva, falácia ecológica e reificação de categorias. A estatística básica pode incluir confusão entre frequências e porcentagens, média e mediana, ou parâmetros populacionais e estatísticas amostrais. É necessário estabelecer uma classificação unificada antes de vincular erros a um perfil real.
+
+## Como selecionar o próximo desafio? {.seccion}
+
+A arquitetura proposta combina currículo, banco de atividades validadas e evidências do perfil do estudante. Um motor pedagógico explícito orienta a progressão. A IA pode apoiar recuperação de materiais, avaliação e feedback, mas não determina autonomamente o currículo nem substitui a supervisão docente.
+
+A equipe reúne e revisa materiais das disciplinas. **Os estudantes não enviam livros ou documentos PDF para jogar.**
+
+## Referências {.seccion}
+
+- Curcio, F. (1987). Comprehension of mathematical relationships expressed in graphs. *Journal for Research in Mathematics Education*, 18(5).
+- Shaughnessy, J. M. (2007). Research on statistics learning and reasoning. In *Second Handbook of Research on Mathematics Teaching and Learning*.
+- Garfield, J., & Ben-Zvi, D. (2008). *Developing Students' Statistical Reasoning*. Springer.
+- Bourdieu, P. (1987 [1979]). The three states of cultural capital.
+- Simondon, G. (2007 [1958]). *On the Mode of Existence of Technical Objects*.
+
+```{=html}
+<script src="../assets/sustancia-interactions.js" defer></script>
+```
+
