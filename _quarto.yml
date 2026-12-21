@@ -29,8 +29,6 @@ website:
         text: Sedimentos
       - href: equipo.qmd
         text: Equipo
-      - href: piloto.qmd
-        text: Demostración
     right:
       - href: index.qmd
         text: Español

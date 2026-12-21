@@ -8,7 +8,7 @@ toc: false
 ::: {.hero}
 # Una experiencia centrada en quien aprende
 
-<p class="hero-sub">La propuesta combina desafíos estadísticos, reflexión y orientación pedagógica. La demostración pública muestra una situación ilustrativa, no el funcionamiento interno de la plataforma.</p>
+<p class="hero-sub">La propuesta combina desafíos estadísticos, reflexión y orientación pedagógica.</p>
 
 :::
 
@@ -19,6 +19,6 @@ toc: false
 El acceso al entorno experimental y a información técnica adicional se organiza mediante demostraciones institucionales coordinadas.
 
 ```{=html}
-<div class="v2-actions"><a class="v2-btn v2-primary" href="piloto.html">Ver demostración →</a><a class="v2-btn" href="universidades.html">Para universidades →</a></div>
+<div class="v2-actions"><a class="v2-btn v2-primary" href="universidades.html">Para universidades →</a></div>
 ```
 

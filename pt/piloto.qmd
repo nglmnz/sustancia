@@ -1,21 +1,17 @@
 ---
 title: ""
-pagetitle: "Demonstração — Sustancia"
+pagetitle: "Piloto temporariamente indisponível — Sustancia"
 lang: pt-BR
 toc: false
 ---
 
-::: {.hero}
-# Explore uma atividade ilustrativa
+::: {.hero .pilot-unavailable}
+# Piloto temporariamente indisponível
 
-<p class="hero-sub">Este exemplo estático ilustra a ideia educacional sem enviar informações a um sistema de avaliação nem solicitar dados pessoais.</p>
+<p class="hero-sub">Sustancia está em desenvolvimento e validação. O piloto não está disponível neste site. Para discutir possíveis colaborações institucionais futuras, entre em contato com a equipe.</p>
 
 :::
 
 ```{=html}
-<section class="public-demo v2-panel"><h2>Em um grupo de domicílios, a renda média é substancialmente superior à renda mediana. Qual interpretação é mais razoável?</h2><ol class="public-demo-options"><li>Todas as pessoas recebem aproximadamente a renda média.</li><li>Um pequeno número de rendas muito altas pode elevar a média.</li><li>A média superior, por si só, comprova a causa da desigualdade.</li></ol><details class="public-demo-details"><summary>Mostrar uma pista e reflexão</summary><p>Uma média alta pode ser influenciada por valores extremos. A mediana descreve a posição central; a diferença não pode, por si só, estabelecer uma causa ou determinar a renda de cada domicílio.</p></details><p class="v2-small">Exercício fictício com orientação pré-escrita. Não avalia seus conhecimentos, não utiliza o motor de Sustancia nem armazena respostas.</p></section>
+<div class="v2-actions"><a class="v2-btn v2-primary" href="universidades.html">Para universidades →</a></div>
 ```
-```{=html}
-<div class="v2-actions"><a class="v2-btn v2-primary" href="universidades.html">Solicitar acesso institucional →</a></div>
-```
-

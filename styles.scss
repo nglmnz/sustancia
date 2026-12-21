@@ -1163,11 +1163,4 @@ html.s3-intro-lock, body.s3-intro-lock { overflow: hidden !important; }
 @media (max-width: 600px) { .s3-architecture-captions { grid-template-columns: 1fr; gap: 1rem; } }
 @media (prefers-reduced-motion: reduce) { body > #intro-splash.s3-intro { transition: none; } }
 
-/* Showcase: safe, static demonstration and clear institutional entry points. */
-.public-demo{padding:clamp(1.25rem,3vw,2.25rem);max-width:900px;margin:2rem auto}
-.public-demo h2{font-size:clamp(1.25rem,2.5vw,1.8rem);line-height:1.35;margin-top:0}
-.public-demo-options{padding-left:1.6rem;display:grid;gap:.75rem;line-height:1.5}
-.public-demo-details{margin:1.5rem 0;padding:1rem 1.15rem;border:1px solid #16265f;border-radius:.5rem;background:rgba(22,38,95,.04)}
-.public-demo-details summary{cursor:pointer;font-weight:700;color:#16265f}
-.public-demo-details p{margin:1rem 0 0}.public-demo-details summary:focus-visible{outline:2px solid #c8341f;outline-offset:3px}
 .s4-habitat-footer .nav-footer-center a{color:inherit;text-decoration:underline}

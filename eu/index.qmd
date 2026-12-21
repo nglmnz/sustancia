@@ -19,7 +19,7 @@ toc: false
 :::
 
 ```{=html}
-<div class="v2-actions"><a class="v2-btn v2-primary" href="piloto.html">Ikusi erakustaldia →</a><a class="v2-btn" href="universidades.html">Unibertsitateentzat →</a></div>
+<div class="v2-actions"><a class="v2-btn v2-primary" href="universidades.html">Unibertsitateentzat →</a><a class="v2-btn" href="pedagogia.html">Ikuspegi pedagogikoa →</a></div>
 ```
 ## Datuekin ikasi, pentsamendua delegatu gabe {.seccion}
 

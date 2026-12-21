@@ -1,21 +1,17 @@
 ---
 title: ""
-pagetitle: "Demostración — Sustancia"
+pagetitle: "Piloto temporalmente no disponible — Sustancia"
 lang: es
 toc: false
 ---
 
-::: {.hero}
-# Explora una actividad ilustrativa
+::: {.hero .pilot-unavailable}
+# Piloto temporalmente no disponible
 
-<p class="hero-sub">En esta demostración estática puedes experimentar la idea pedagógica, sin enviar información a un sistema de evaluación ni ingresar datos personales.</p>
+<p class="hero-sub">Sustancia se encuentra en desarrollo y validación. El piloto no está disponible desde este sitio. Para conocer las posibilidades de una futura colaboración institucional, contacta al equipo.</p>
 
 :::
 
 ```{=html}
-<section class="public-demo v2-panel"><h2>En un grupo de hogares, el ingreso medio es sustancialmente mayor que el ingreso mediano. ¿Qué interpretación consideras más razonable?</h2><ol class="public-demo-options"><li>Todas las personas reciben aproximadamente el ingreso medio.</li><li>Un pequeño número de ingresos muy altos podría elevar la media.</li><li>La media superior a la mediana demuestra por sí sola cuál es la causa de la desigualdad.</li></ol><details class="public-demo-details"><summary>Mostrar una pista y reflexión</summary><p>Una media elevada puede verse influida por valores extremos. La mediana describe la posición central; la diferencia no permite demostrar por sí sola una causa ni afirmar lo que gana cada hogar.</p></details><p class="v2-small">Ejercicio ficticio con una pista preescrita. No es una evaluación de tus conocimientos, ni utiliza el motor de Sustancia, ni almacena respuestas.</p></section>
+<div class="v2-actions"><a class="v2-btn v2-primary" href="universidades.html">Para universidades →</a></div>
 ```
-```{=html}
-<div class="v2-actions"><a class="v2-btn v2-primary" href="universidades.html">Solicitar acceso institucional →</a></div>
-```
-

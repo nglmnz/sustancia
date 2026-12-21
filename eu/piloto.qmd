@@ -1,21 +1,17 @@
 ---
 title: ""
-pagetitle: "Erakustaldia — Sustancia"
+pagetitle: "Pilotua aldi baterako ez dago erabilgarri — Sustancia"
 lang: eu
 toc: false
 ---
 
-::: {.hero}
-# Ariketa ilustratibo bat aztertu
+::: {.hero .pilot-unavailable}
+# Pilotua aldi baterako ez dago erabilgarri
 
-<p class="hero-sub">Adibide estatiko honek ideia pedagogikoa erakusten du, ebaluazio-sistema batera informaziorik bidali edo datu pertsonalik eskatu gabe.</p>
+<p class="hero-sub">Sustancia garapen- eta baliozkotze-fasean dago. Pilotua ez dago webgune honetan eskuragarri. Etorkizuneko erakunde-lankidetza aztertzeko, jarri harremanetan taldearekin.</p>
 
 :::
 
 ```{=html}
-<section class="public-demo v2-panel"><h2>Etxeen talde batean, batez besteko errenta mediana baino askoz handiagoa da. Zein interpretazio da zentzuzkoena?</h2><ol class="public-demo-options"><li>Pertsona guztiek batez besteko errentaren inguruko kopurua jasotzen dute.</li><li>Errenta oso altu gutxi batzuek batezbestekoa igo dezakete.</li><li>Batezbesteko handiagoak berez frogatzen du desberdintasunaren kausa.</li></ol><details class="public-demo-details"><summary>Ikusi pista eta hausnarketa</summary><p>Muturreko balioek batezbestekoan eragina izan dezakete. Medianak erdiko posizioa adierazten du; aldeak ez du berez kausa bat frogatzen, ezta etxe bakoitzaren errenta zehazten ere.</p></details><p class="v2-small">Fikziozko ariketa aurrez idatzitako orientazioarekin. Ez ditu zure ezagutzak ebaluatzen, ez du Sustanciaren motorra erabiltzen eta ez du erantzunik gordetzen.</p></section>
+<div class="v2-actions"><a class="v2-btn v2-primary" href="universidades.html">Unibertsitateentzat →</a></div>
 ```
-```{=html}
-<div class="v2-actions"><a class="v2-btn v2-primary" href="universidades.html">Eskatu erakunderako sarbidea →</a></div>
-```
-
