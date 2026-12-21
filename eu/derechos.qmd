@@ -1,0 +1,28 @@
+---
+title: ""
+pagetitle: "Eskubideak eta erabilera — Sustancia"
+lang: eu
+toc: false
+---
+
+::: {.hero}
+# Eskubideak eta erabilera-baldintzak
+
+<p class="hero-sub">Webgune hau proiektuaren aurkezpen publikoa da. Argitaratzeak ez du berrerabiltzeko baimen orokorrik ematen.</p>
+
+:::
+
+- Jatorrizko edukien, kodearen, diseinuaren, izenaren eta identitate bisualaren eskubideak dagozkien titularrenak dira. Hirugarrenen materialek beren baldintzak eta aitortzak mantentzen dituzte.
+
+- Babestutako edukiak erreproduzitu, egokitu, banatu, beste produktuetan txertatu edo merkataritza-xedez ustiatzeko dagokion baimena behar da, legeak edo berariazko lizentziak baimentzen duenetan izan ezik.
+
+- Ez da Creative Commons lizentzia orokorrik ezta software-lizentzia irekirik ezarri. Etorkizuneko lizentzien irismena eta titulartasuna berariaz adieraziko dira.
+
+- Erakustaldi publikoa adibide ilustratiboa da eta ez ditu bisitarien erantzunak jasotzen. Ez bidali datu pertsonalik dagokion akordiorik gabe.
+
+Baimenak, lankidetzak, erakundeetarako erakustaldiak edo lizentziak: jarri harremanetan taldearekin.
+
+```{=html}
+<div class="v2-actions"><a class="v2-btn v2-primary" href="mailto:anmunozr@alumnos.uahurtado.cl">Eskatu bilera →</a></div>
+```
+

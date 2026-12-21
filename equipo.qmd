@@ -1,41 +1,24 @@
 ---
-title: "Proyecto y equipo"
-description: "Investigación interdisciplinaria y equipo del proyecto Sustancia."
+title: ""
+pagetitle: "Equipo — Sustancia"
+lang: es
+toc: false
 ---
 
 ::: {.hero}
-<div class="eyebrow">Proyecto interdisciplinario · en desarrollo</div>
+# Un proyecto interdisciplinario
 
-# Interpretar datos exige <em>construir criterio</em>
+<p class="hero-sub">Sustancia conecta sociología, educación estadística, investigación y tecnología. Se desarrolla desde una perspectiva interdisciplinaria con vocación de colaboración científica.</p>
 
-<p class="hero-sub">Sustancia une investigación social, educación estadística y desarrollo tecnológico para explorar cómo aprender a razonar con datos sin delegar el trabajo intelectual.</p>
 :::
 
-## Origen del proyecto {.seccion}
+```{=html}
+<div class="v2-card-grid v2-team"><article class="v2-card"><h3>Ángel Muñoz</h3><p>Dirección y coordinación del proyecto</p><p class="v2-small">Universidad Alberto Hurtado</p></article><article class="v2-card"><h3>Tamara Gómez</h3><p>Investigación y comunicación</p><p class="v2-small">Universidad Alberto Hurtado</p></article><article class="v2-card"><h3>Nicolás Williams</h3><p>Metodología y evaluación</p><p class="v2-small">Pontificia Universidad Católica de Chile</p></article><article class="v2-card"><h3>Nicolás Ayarza</h3><p>Desarrollo tecnológico</p><p class="v2-small">DUOC UC</p></article></div>
+```
 
-Sustancia nace de una pregunta: ¿qué ocurre cuando las herramientas de análisis y los modelos generativos facilitan obtener un resultado, pero no garantizan comprender su significado? El proyecto propone una arquitectura de aprendizaje donde el estudiante interpreta, recibe retroalimentación y revisa su propio razonamiento.
+Las instituciones mencionadas identifican la trayectoria de los integrantes; no implican respaldo, representación o convenio institucional.
 
-El corpus inicial proviene de la investigación sobre habitus tecnológico y salud mental en estudiantes universitarios de primer año (n = 276, cinco carreras), con proyección hacia materiales curriculares de Estadística I. El diseño busca distinguir entre ejecutar procedimientos, interpretar resultados y reconocer los límites de las conclusiones.
+```{=html}
+<div class="v2-actions"><a class="v2-btn v2-primary" href="mailto:anmunozr@alumnos.uahurtado.cl">Contacto del proyecto →</a><a class="v2-btn" href="derechos.html">Derechos y uso →</a></div>
+```
 
-## Equipo {.seccion}
-
-<div class="v2-card-grid v2-team">
-  <article class="v2-card"><span class="v2-kicker">DISEÑO PEDAGÓGICO · UAH</span><h3>Ángel Muñoz</h3><p>Sociología, Universidad Alberto Hurtado.</p><p class="v2-small">Coordinación del proyecto, modelo pedagógico y prototipo en R/Shiny. Junto con Nicolás Ayarza, desarrollo de los agentes especializados y del acervo curricular estructurado.</p></article>
-  <article class="v2-card"><span class="v2-kicker">INVESTIGACIÓN · UAH</span><h3>Tamara Gómez</h3><p>Sociología, Universidad Alberto Hurtado.</p><p class="v2-small">Desarrollo académico e investigativo, revisión de literatura, documentación y apoyo a la evaluación y validación humana en conjunto con Nicolás Williams.</p></article>
-  <article class="v2-card"><span class="v2-kicker">METODOLOGÍA Y VALIDACIÓN · UC</span><h3>Nicolás Williams</h3><p>Magíster en Sociología, Pontificia Universidad Católica de Chile.</p><p class="v2-small">Diseño y ejecución metodológica: comparación de codificaciones humanas y del evaluador, cálculo del kappa de Cohen, análisis de discrepancias y mejoras iterativas de las rúbricas, con el apoyo de Tamara Gómez.</p></article>
-  <article class="v2-card"><span class="v2-kicker">AGENTES Y ACERVO · DUOC UC</span><h3>Nicolás Ayarza</h3><p>Ingeniero Informático, DUOC UC.</p><p class="v2-small">Desarrollo junto con Ángel Muñoz de agentes especializados, procesamiento de fuentes y base estructurada de conocimiento estadístico, con trazabilidad y revisión curricular humana.</p></article>
-</div>
-
-La formación académica de los integrantes identifica su trayectoria. **No implica patrocinio, convenio ni representación institucional de las entidades mencionadas.**
-
-<p class="s3-team-note"><strong>Frentes de trabajo actuales.</strong> La validación metodológica comparará las codificaciones humanas expertas con el evaluador automatizado mediante kappa de Cohen (ponderado cuando corresponda a categorías ordinales). En paralelo, el desarrollo técnico organizará textos de estadística con derechos de uso adecuados, trazabilidad de fuentes y supervisión humana para construir un acervo curricular estructurado. Son tareas en desarrollo, no resultados de validación ya obtenidos.</p>
-
-## Investigación y desarrollo {.seccion}
-
-La plataforma se concibe como una herramienta formativa y, a la vez, un entorno para investigar procesos de aprendizaje. Entre las preguntas del proyecto están la persistencia de errores, las diferencias entre operaciones estadísticas, la revisión de argumentos después de recibir retroalimentación y la transferencia hacia otros contextos.
-
-El siguiente desarrollo contempla un banco curricular revisado por humanos, un diagnóstico de entrada, un vector multidimensional y reglas explícitas de selección de actividades. Estas capacidades aún requieren implementación y validación.
-
-## Contacto {.seccion}
-
-[Escribir al proyecto](mailto:anmunozr@alumnos.uahurtado.cl) · [Repositorio de Sustancia](https://github.com/nglmnz/sustancia)

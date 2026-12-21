@@ -1,0 +1,28 @@
+---
+title: ""
+pagetitle: "Derechos y uso — Sustancia"
+lang: es
+toc: false
+---
+
+::: {.hero}
+# Derechos y condiciones de uso
+
+<p class="hero-sub">Este sitio es una presentación pública del proyecto. Su publicación no equivale a una autorización general de reutilización.</p>
+
+:::
+
+- Los derechos sobre los contenidos originales, código, diseño, nombre e identidad corresponden a sus respectivos titulares. Los materiales de terceros mantienen sus propias condiciones y atribuciones.
+
+- La reproducción, adaptación, distribución, incorporación en otros productos o explotación de contenidos protegidos requiere la autorización que corresponda, salvo los usos permitidos por ley o por una licencia específica expresamente indicada.
+
+- No se ha adoptado una licencia general Creative Commons ni una licencia abierta para el software. Cualquier futura licencia se identificará de forma explícita, con su alcance y titularidad.
+
+- El entorno de demostración es exclusivamente ilustrativo, no recibe respuestas ni recopila datos introducidos por el visitante. No introduzcas datos personales en comunicaciones o demostraciones sin un acuerdo adecuado.
+
+Para permisos, colaboraciones, acceso a demostraciones institucionales o licencias, contacta al equipo.
+
+```{=html}
+<div class="v2-actions"><a class="v2-btn v2-primary" href="mailto:anmunozr@alumnos.uahurtado.cl">Solicitar una reunión →</a></div>
+```
+

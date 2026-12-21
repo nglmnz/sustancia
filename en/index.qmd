@@ -1,161 +1,47 @@
 ---
-title: "Sustancia"
-description: "A project for learning to reason with statistical evidence."
+title: ""
+pagetitle: "Sustancia"
 lang: en
+toc: false
 ---
 
 ```{=html}
-<div id="intro-splash" class="s3-intro" aria-label="Sustancia audiovisual introduction">
-  <video id="intro-video" autoplay muted playsinline preload="auto" poster="../assets/portada sustancia.png" aria-label="Sustancia introduction video">
-    <source src="../video_entrada.mp4" type="video/mp4">
-  </video>
-  <button type="button" id="btn-saltar-intro" class="s3-skip">Skip intro →</button>
-</div>
-<noscript><style>#intro-splash{display:none!important}</style></noscript>
+<div id="intro-splash" class="s3-intro" aria-label="Sustancia"><video id="intro-video" autoplay muted playsinline preload="auto" poster="../assets/portada%20sustancia.png"><source src="../video_entrada.mp4" type="video/mp4"></video><button type="button" id="btn-saltar-intro" class="s3-skip">Skip intro →</button></div><noscript><style>#intro-splash{display:none!important}</style></noscript>
 ```
-
 ::: {.hero}
-<div class="eyebrow">Sustancia · statistical learning laboratory · in development</div>
-
 # Reading a table is not the same as interpreting it.
 
-<p class="hero-sub"><strong>Sustancia</strong> is a web-based learning game that helps students interpret statistical results in context, across sociology, psychology, public policy, health, and other fields. The current prototype invites players to write their own interpretations and receive formative feedback. Its next stage explores an initial diagnostic, a multidimensional mastery profile, and activities that respond to students' learning trajectories.</p>
+<p class="hero-sub">Sustancia is an educational experience for statistical learning: work with data, formulate interpretations and develop your own judgment. A research and development project that places artificial intelligence at the service of learning rather than replacing thought.</p>
+```{=html}
+<img src="../assets/portada%20sustancia.png" class="s3-hero-art" alt="Sustancia" width="1536" height="1024" fetchpriority="high">
+```
 
-<p class="s3-opening-thesis">Statistical reasoning is not a straight climb from a simple answer to a complex one. It brings together knowledge of concepts, statistical operations, interpretation, critical judgment, and the ability to revise an argument. Sustancia explores how to learn across these connected dimensions.</p>
-
-![](../assets/portada sustancia.png){.s3-hero-art alt="Sustancia project visual identity"}
 :::
 
-<p class="v2-lead"><strong>Learning statistics means learning to think with data.</strong> Reaching a numerical result is not enough: we must also understand its meaning, question its limitations, and transfer what we have learned.</p>
-
-<div class="v2-actions"><a href="como-funciona.qmd" class="v2-btn v2-primary">How learning will work →</a><a href="piloto.qmd" class="v2-btn">Explore the current prototype ↗</a></div>
-
-
-## The difference is who does the intellectual work {.seccion #arquitecturas-aprendizaje}
-
-AI can deliver a finished answer or help someone revise their own interpretation. Sustancia proposes the second path: produce, receive feedback, and think again.
+```{=html}
+<div class="v2-actions"><a class="v2-btn v2-primary" href="piloto.html">Explore the demonstration →</a><a class="v2-btn" href="universidades.html">For universities →</a></div>
+```
+## Learn with data, not by outsourcing thought {.seccion}
 
 ```{=html}
-<figure class="s3-architecture-art">
-  <img src="../assets/arquitecturas-aprendizaje.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="Two learning architectures in a pixel-art temple: on the left, a learner receives finished answers while their substance flows into a machine; on the right, they write, build, and strengthen their knowledge with AI questions and hints.">
-  <figcaption class="s3-architecture-captions">
-    <p><strong>Delegate the answer</strong>The output accumulates outside the learner; the opportunity to practise is skipped.</p>
-    <p><strong>Build understanding</strong>The learner produces, revises, and applies; knowledge develops within them.</p>
-  </figcaption>
-</figure>
+<div class="v2-card-grid"><article class="v2-card"><h3>Practice</h3><p>Interpret charts, tables and results in meaningful situations.</p></article>
+<article class="v2-card"><h3>Reflect</h3><p>Revisit arguments, limitations and assumptions with formative guidance.</p></article>
+<article class="v2-card"><h3>Transfer</h3><p>Apply what you learn to new problems and disciplines.</p></article></div>
 ```
 
-[Explore the conceptual foundations →](fundamentacion.qmd)
-
-## Statistical reasoning has more than one dimension {.seccion}
-
-**Statistical reasoning is not a single skill, and learning it is not a universal linear path.** It involves understanding concepts, selecting and applying procedures, interpreting evidence in context, examining uncertainty and assumptions, and revising arguments. A learner may be strong in one area while still developing another.
-
-**N1–N4 describes interpretive depth—only one dimension of the proposed mastery profile.** It is a useful lens for comparing interpretations of a particular output, not a four-step sequence through which all statistical learning must pass.
-
-A learner may get the calculation right but struggle to interpret it. Someone else may reason critically yet need more practice with procedures. Sustancia's proposed mastery profile therefore separates **concepts, operations, interpretive depth, recurring errors, and development over time**, rather than reducing learning to one grade.
-
-<div class="v2-card-grid">
-  <article class="v2-card"><span class="v2-kicker">01 · CONCEPTS</span><h3>What you understand</h3><p>Variables, measures, graphs, distributions, and statistical concepts at different levels of study.</p></article>
-  <article class="v2-card"><span class="v2-kicker">02 · OPERATIONS</span><h3>What you can do</h3><p>Recognize, describe, calculate, compare, interpret, contextualize, critique, and transfer.</p></article>
-  <article class="v2-card"><span class="v2-kicker">03 · INTERPRETATION</span><h3>How deeply you reason</h3><p>N1 technical reading; N2 statistical interpretation; N3 substantive interpretation; N4 critical reflection.</p></article>
-  <article class="v2-card"><span class="v2-kicker">04 · LEARNING PATH</span><h3>How your thinking changes</h3><p>Initial responses, feedback, and revisions can provide fresh evidence of learning.</p></article>
-</div>
-
-[Explore two simulated mastery profiles →](pedagogia.qmd)
-
-## See the difference {.seccion}
-
-Consider **one dimension of this broader model: interpretive depth**. The two responses below use the same illustrative regression table. Their comparison shows different ways of interpreting a result; it does **not** define a mandatory N1 → N4 path or capture the entirety of statistical reasoning.
-
-<table class="demo-tabla">
-<caption>Illustrative regression example for teaching purposes; figures are not presented as verified estimates from the study.</caption>
-<thead><tr><th>Predictor</th><th>β</th><th>p</th></tr></thead>
-<tbody>
-<tr><td>Compulsive use (IDA)</td><td>.38</td><td>&lt; .001</td></tr>
-<tr><td>Gender (woman)</td><td>.24</td><td>.002</td></tr>
-<tr class="fila-ns"><td>Screen time</td><td>.05</td><td>.41</td></tr>
-</tbody>
-</table>
-
-::: {.comparacion}
-<div class="carta carta-n1">
-<span class="nivel-tag">LEVEL 1 · TECHNICAL READING</span>
-<p>"Compulsive use and gender are statistically significant (p&nbsp;&lt;&nbsp;.05). Screen time is not statistically significant."</p>
-<div class="veredicto">Technical reading: identifies the reported statistical significance without yet discussing the substantive question.</div>
-</div>
-
-<div class="carta carta-n3">
-<span class="nivel-tag">LEVEL 3 · SUBSTANTIVE INTERPRETATION</span>
-<p>"In this illustrative model, compulsive use shows a positive association with poorer mental health, while screen time has no statistically significant coefficient. This raises questions about patterns of use as well as duration, without proving causality or showing that screen time has no effect."</p>
-<div class="veredicto">Substantive interpretation: relates the estimates to a research question and states what the evidence cannot establish.</div>
-</div>
-:::
-
-<p class="s3-example-note"><strong>What this comparison does—and does not—show:</strong> N1 and N3 are examples of interpretive depth, not ranks of the learner as a whole. A non-significant p-value is not evidence of zero effect, and an association by itself does not establish causality. Different statistical tasks mobilize other dimensions of the mastery profile.</p>
-
-## From responding to revising {.seccion}
-
-**The same learning cycle can support different kinds of reasoning.** Select a case—from social sciences, health, survey research, or engineering—and move through five stages. See how feedback can invite a learner to rethink an answer instead of receiving a ready-made conclusion.
-
-```{=html}
-<div class="s3-examples" data-s3-examples>
-  <div class="s3-examples-top"><span class="v2-kicker">LABORATORY · FOUR CONTEXTS</span><span class="s3-example-counter" data-s3-example-counter>1 of 5 · simulated example</span></div>
-  <div class="s3-example-choices" role="group" aria-label="Choose a statistical context">
-    <button type="button" data-s3-example="ingresos" aria-pressed="true">Income</button>
-    <button type="button" data-s3-example="salud" aria-pressed="false">Health</button>
-    <button type="button" data-s3-example="encuestas" aria-pressed="false">Surveys</button>
-    <button type="button" data-s3-example="ingenieria" aria-pressed="false">Engineering</button>
-  </div>
-  <div class="s3-example-timeline" role="group" aria-label="Explore the learning cycle">
-    <button type="button" data-s3-stage="0" aria-pressed="true">1. Challenge</button>
-    <button type="button" data-s3-stage="1" aria-pressed="false">2. Response</button>
-    <button type="button" data-s3-stage="2" aria-pressed="false">3. Feedback</button>
-    <button type="button" data-s3-stage="3" aria-pressed="false">4. Revision</button>
-    <button type="button" data-s3-stage="4" aria-pressed="false">5. Evidence</button>
-  </div>
-  <div class="s3-example-panel" aria-live="polite">
-    <span class="v2-kicker" data-s3-example-role>Learning challenge</span>
-    <h3 data-s3-example-heading>Income and outliers · Social sciences</h3>
-    <p data-s3-example-text>In a municipality, mean income is much higher than median income. What might this mean?</p>
-    <button type="button" class="s3-next" data-s3-example-next>See the next stage →</button>
-  </div>
-  <p class="v2-small">Hypothetical demonstrations, not real student conversations or evidence of effectiveness. Students produce their own answers; the AI does not do that work for them.</p>
-</div>
-```
-
-## How it is intended to work {.seccion}
-
-The adaptive design envisages an **initial diagnostic**, a **multidimensional mastery profile**, curriculum-linked activity selection, and a guided revision cycle. Students begin by taking on challenges provided by the system; **they do not upload documents**. Course materials and exercises are reviewed by the academic team.
-
-<div class="v2-actions"><a class="v2-btn v2-primary" href="como-funciona.qmd">Follow the student's journey →</a><a class="v2-btn" href="universidades.qmd">For universities →</a></div>
-
-## The intellectual foundation {.seccion}
-
-```{=html}
-<div class="marco-layout">
-  <div class="marco-texto"><div class="cita-marco">The project takes inspiration from Gilbert Simondon: learning statistics means more than operating techniques. It involves understanding the decisions that produce results, the assumptions behind them, and the conclusions they cannot support.</div></div>
-  <div class="marco-video"><video autoplay loop muted playsinline class="video-chico" aria-label="Illustrative project video"><source src="../maya.mp4" type="video/mp4">Your browser does not support video.</video></div>
-</div>
-```
-
-The prototype's original material comes from an empirical study of technological habitus and mental health among first-year university students (*n* = 276). The broader educational proposal now extends to statistical learning across disciplines.
 
 ## Project status {.seccion}
 
-Not all components of Sustancia are available yet. The following distinctions separate what can be explored today from what is under design.
+An experimental prototype exists. Platform development, institutional adaptation and systematic validation are ongoing. We do not present unvalidated capabilities or effectiveness claims as established.
+
+## Interested in exploring Sustancia at your institution? {.seccion}
+
+We welcome conversations with universities, educators and research teams interested in scoped pilots, scientific evaluation and responsible implementation.
 
 ```{=html}
-<div class="s3-status-grid">
-  <article class="s3-status"><span class="s3-badge s3-now">AVAILABLE</span><h3>Shiny prototype</h3><p>Interpretation tasks and an initial approach to formative feedback.</p></article>
-  <article class="s3-status"><span class="s3-badge s3-now">DOCUMENTED</span><h3>Pedagogical framework</h3><p>Error taxonomy, N1–N4, and the project's theoretical foundations.</p></article>
-  <article class="s3-status"><span class="s3-badge s3-next-state">IN DEVELOPMENT</span><h3>Mastery profile</h3><p>Initial diagnostic and a multidimensional profile grounded in evidence.</p></article>
-  <article class="s3-status"><span class="s3-badge s3-next-state">PLANNED</span><h3>Adaptation and dashboards</h3><p>Recursive feedback, activity selection, and tools for educators and institutions.</p></article>
-</div>
+<div class="v2-actions"><a class="v2-btn v2-primary" href="mailto:anmunozr@alumnos.uahurtado.cl">Request a meeting →</a><a class="v2-btn" href="universidades.html">For universities →</a></div>
 ```
-
-[Read the theoretical foundations →](fundamentacion.qmd) · [Explore the pedagogical model →](pedagogia.qmd)
-
 ```{=html}
 <script src="../assets/sustancia-interactions.js" defer></script>
 ```
+

@@ -47,3 +47,18 @@ po/*~
 
 # RStudio Connect folder
 rsconnect/
+
+# Quarto generated outputs and local/private material
+_site/
+.quarto/
+.Rproj.user/
+.env
+.env.*
+!.env.example
+private/
+internal/
+data/
+*.key
+*.pem
+*.rds
+*.sqlite

@@ -2,34 +2,35 @@ project:
   type: website
   output-dir: _site
   resources:
-    - assets/videos/*.mp4
+    - video_entrada.mp4
     - assets/*.jpeg
+    - assets/*.png
+    - assets/sustancia-interactions.js
     - assets/sedimentos/*.webp
-
 website:
   title: "Sustancia"
-  description: "Laboratorio de aprendizaje adaptativo del razonamiento estadístico"
+  description: "Experiencia educativa de aprendizaje estadístico"
   navbar:
     background: "#16265F"
     foreground: "#F7F7F2"
     logo: assets/logo-sustancia.png
-    logo-alt: "Sustancia - Inicio"
+    logo-alt: "Sustancia"
     logo-href: index.qmd
     left:
       - href: fundamentacion.qmd
         text: Fundamentación
       - href: pedagogia.qmd
-        text: Modelo pedagógico
+        text: Enfoque pedagógico
       - href: como-funciona.qmd
-        text: Cómo funciona
+        text: Experiencia
       - href: universidades.qmd
-        text: Universidades
+        text: Instituciones
       - href: sedimentos.qmd
         text: Sedimentos
       - href: equipo.qmd
         text: Equipo
       - href: piloto.qmd
-        text: Prototipo
+        text: Demostración
     right:
       - href: index.qmd
         text: Español
@@ -40,9 +41,8 @@ website:
       - href: pt/index.qmd
         text: Português
   page-footer:
-    center: "Sustancia · Proyecto interdisciplinario en investigación y desarrollo · 2026"
+    center: "© 2026 Sustancia · [Derechos y uso](derechos.qmd)"
     background: "#14161A"
-
 format:
   html:
     theme:

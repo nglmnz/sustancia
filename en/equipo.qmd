@@ -1,42 +1,24 @@
 ---
-title: "Project and team"
-description: "The interdisciplinary team and research goals behind Sustancia."
+title: ""
+pagetitle: "Team — Sustancia"
 lang: en
+toc: false
 ---
 
 ::: {.hero}
-<div class="eyebrow">Interdisciplinary project · in development</div>
+# An interdisciplinary project
 
-# Interpreting data means <em>developing judgment</em>
+<p class="hero-sub">Sustancia connects sociology, statistical education, research and technology with a commitment to scientific collaboration.</p>
 
-<p class="hero-sub">Sustancia brings together social research, statistics education, and software development to explore how learners can reason with data while retaining ownership of the intellectual work.</p>
 :::
 
-## Where the project comes from {.seccion}
+```{=html}
+<div class="v2-card-grid v2-team"><article class="v2-card"><h3>Ángel Muñoz</h3><p>Project direction and coordination</p><p class="v2-small">Universidad Alberto Hurtado</p></article><article class="v2-card"><h3>Tamara Gómez</h3><p>Research and communications</p><p class="v2-small">Universidad Alberto Hurtado</p></article><article class="v2-card"><h3>Nicolás Williams</h3><p>Methodology and evaluation</p><p class="v2-small">Pontificia Universidad Católica de Chile</p></article><article class="v2-card"><h3>Nicolás Ayarza</h3><p>Technology development</p><p class="v2-small">DUOC UC</p></article></div>
+```
 
-Sustancia began with a question: what happens when analytical tools and generative models make it easier to obtain statistical results without guaranteeing that users understand their meaning? The project proposes a learning architecture in which students interpret findings, receive formative feedback, and revise their reasoning.
+The institutions identify team members' academic backgrounds; they do not imply endorsement, representation or institutional agreements.
 
-The prototype's initial dataset comes from research on technological habitus and mental health among first-year university students (*n* = 276, five degree programs). The project is now expanding toward curriculum-linked statistical learning. The design distinguishes performing a procedure, interpreting the resulting data, and recognizing the limits of a conclusion.
+```{=html}
+<div class="v2-actions"><a class="v2-btn v2-primary" href="mailto:anmunozr@alumnos.uahurtado.cl">Project contact →</a><a class="v2-btn" href="derechos.html">Rights and use →</a></div>
+```
 
-## Our team {.seccion}
-
-<div class="v2-card-grid v2-team">
-  <article class="v2-card"><span class="v2-kicker">PEDAGOGICAL DESIGN · UAH</span><h3>Ángel Muñoz</h3><p>Sociology, Universidad Alberto Hurtado.</p><p class="v2-small">Project coordination, pedagogical model and R/Shiny prototype. Co-develops the specialized agents and curricular knowledge base with Nicolás Ayarza.</p></article>
-  <article class="v2-card"><span class="v2-kicker">RESEARCH · UAH</span><h3>Tamara Gómez</h3><p>Sociology, Universidad Alberto Hurtado.</p><p class="v2-small">Academic and research development, literature review, documentation, and support for human evaluation and validation alongside Nicolás Williams.</p></article>
-  <article class="v2-card"><span class="v2-kicker">METHODOLOGY AND VALIDATION · UC</span><h3>Nicolás Williams</h3><p>Master's degree in Sociology, Pontificia Universidad Católica de Chile.</p><p class="v2-small">Methodological design and evaluation: human–AI coding comparisons, Cohen's kappa for inter-rater agreement, discrepancy analysis, and iterative improvement of the assessment rubric, in collaboration with Tamara Gómez.</p></article>
-  <article class="v2-card"><span class="v2-kicker">AGENTS AND KNOWLEDGE BASE · DUOC UC</span><h3>Nicolás Ayarza</h3><p>Computer Engineer, DUOC UC.</p><p class="v2-small">Co-develops specialized agents, source processing, and the structured statistical knowledge base with Ángel Muñoz, preserving provenance and human curricular review.</p></article>
-</div>
-
-Academic affiliations describe individual educational backgrounds. **They do not imply institutional sponsorship, endorsement, or formal representation.**
-
-<p class="s3-team-note"><strong>Current workstreams.</strong> Methodological validation will examine agreement between expert human coding and the automated evaluator, using Cohen's kappa (weighted when appropriate for ordered categories). In parallel, the technology workstream will curate authorized statistics texts, trace each source, and build structured learning activities through specialized agents. These are planned activities, not validated outcomes.</p>
-
-## Research and development {.seccion}
-
-Sustancia is conceived both as a learning tool and as a potential environment for research on educational processes. Questions of interest include the persistence of misconceptions, differences between statistical operations, how arguments change after feedback, and whether principles transfer to new contexts.
-
-The next stages envisage a human-reviewed curricular activity bank, an initial diagnostic, a multidimensional mastery profile, and explicit activity-selection rules. These components have not yet been fully implemented or validated.
-
-## Contact {.seccion}
-
-[Contact the project](mailto:anmunozr@alumnos.uahurtado.cl) · [Sustancia on GitHub](https://github.com/nglmnz/sustancia)
