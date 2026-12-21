@@ -18,7 +18,7 @@ toc: false
 
 - Ez da Creative Commons lizentzia orokorrik ezta software-lizentzia irekirik ezarri. Etorkizuneko lizentzien irismena eta titulartasuna berariaz adieraziko dira.
 
-- Erakustaldi publikoa adibide ilustratiboa da eta ez ditu bisitarien erantzunak jasotzen. Ez bidali datu pertsonalik dagokion akordiorik gabe.
+- Webguneak ez du ebaluazio-jarduerarik eskaintzen eta ez du ikasleen erantzunik jasotzen. Ez bidali datu pertsonalik dagokion akordiorik gabe.
 
 Baimenak, lankidetzak, erakundeetarako erakustaldiak edo lizentziak: jarri harremanetan taldearekin.
 

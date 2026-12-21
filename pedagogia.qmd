@@ -19,6 +19,6 @@ toc: false
 <article class="v2-card"><h3>Evaluación responsable</h3><p>El enfoque requiere evidencia científica y supervisión humana. Las funcionalidades adaptativas y su impacto se investigan; no se presentan como validadas.</p></article></div>
 ```
 ```{=html}
-<div class="v2-actions"><a class="v2-btn v2-primary" href="piloto.html">Ver demostración →</a><a class="v2-btn" href="fundamentacion.html">Fundamentación →</a></div>
+<div class="v2-actions"><a class="v2-btn v2-primary" href="universidades.html">Para universidades →</a><a class="v2-btn" href="fundamentacion.html">Fundamentación →</a></div>
 ```
 

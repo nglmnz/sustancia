@@ -1,21 +1,17 @@
 ---
 title: ""
-pagetitle: "Demonstration — Sustancia"
+pagetitle: "Pilot temporarily unavailable — Sustancia"
 lang: en
 toc: false
 ---
 
-::: {.hero}
-# Explore an illustrative activity
+::: {.hero .pilot-unavailable}
+# Pilot temporarily unavailable
 
-<p class="hero-sub">This static example illustrates the educational idea without sending information to an evaluation system or asking for personal data.</p>
+<p class="hero-sub">Sustancia is under development and validation. The pilot is not available through this website. To discuss potential future institutional collaboration, contact the team.</p>
 
 :::
 
 ```{=html}
-<section class="public-demo v2-panel"><h2>In a group of households, mean income is substantially higher than median income. Which interpretation is most reasonable?</h2><ol class="public-demo-options"><li>Everyone receives approximately the mean income.</li><li>A small number of very high incomes could increase the mean.</li><li>A higher mean by itself proves the cause of inequality.</li></ol><details class="public-demo-details"><summary>Show a hint and reflection</summary><p>A high mean can be influenced by extreme values. The median describes the central position; the difference alone cannot establish a cause or specify every household's income.</p></details><p class="v2-small">Fictional exercise with prewritten guidance. It neither evaluates your knowledge nor uses Sustancia's engine or stores responses.</p></section>
+<div class="v2-actions"><a class="v2-btn v2-primary" href="universidades.html">For universities →</a></div>
 ```
-```{=html}
-<div class="v2-actions"><a class="v2-btn v2-primary" href="universidades.html">Request institutional access →</a></div>
-```
-

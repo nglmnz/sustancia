@@ -18,7 +18,7 @@ toc: false
 
 - Não foi adotada uma licença geral Creative Commons nem uma licença aberta para o software. Qualquer licença futura será identificada expressamente com seu alcance e titularidade.
 
-- A demonstração pública é apenas ilustrativa e não recebe nem coleta respostas dos visitantes. Não envie dados pessoais em comunicações ou demonstrações sem um acordo adequado.
+- O site não oferece atividades de avaliação nem recebe respostas de estudantes. Não envie dados pessoais sem um acordo adequado.
 
 Contate a equipe para permissões, colaborações, demonstrações institucionais ou licenciamento.
 

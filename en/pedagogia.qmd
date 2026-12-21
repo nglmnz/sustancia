@@ -19,6 +19,6 @@ toc: false
 <article class="v2-card"><h3>Responsible evaluation</h3><p>The approach requires scientific evidence and human oversight. Adaptive capabilities and their effects are under research, not presented as validated.</p></article></div>
 ```
 ```{=html}
-<div class="v2-actions"><a class="v2-btn v2-primary" href="piloto.html">Explore the demonstration →</a><a class="v2-btn" href="fundamentacion.html">Foundations →</a></div>
+<div class="v2-actions"><a class="v2-btn v2-primary" href="universidades.html">For universities →</a><a class="v2-btn" href="fundamentacion.html">Foundations →</a></div>
 ```
 

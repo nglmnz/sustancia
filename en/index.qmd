@@ -19,7 +19,7 @@ toc: false
 :::
 
 ```{=html}
-<div class="v2-actions"><a class="v2-btn v2-primary" href="piloto.html">Explore the demonstration →</a><a class="v2-btn" href="universidades.html">For universities →</a></div>
+<div class="v2-actions"><a class="v2-btn v2-primary" href="universidades.html">For universities →</a><a class="v2-btn" href="pedagogia.html">Pedagogical approach →</a></div>
 ```
 ## Learn with data, not by outsourcing thought {.seccion}
 

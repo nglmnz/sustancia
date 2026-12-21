@@ -17,7 +17,7 @@ jobs:
           node -e "const fs=require('fs'),vm=require('vm');const s=fs.readFileSync('assets/language-switch.html','utf8').trim().replace(/^<script>\\s*|\\s*<\\/script>$/g,'');new vm.Script(s)"
       - name: Render clean public website
         run: quarto render
-      - name: Validate localized pages, links and static demo
+      - name: Validate localized pages and pilot access notice
         run: |
           python - <<'PY'
           from pathlib import Path
@@ -33,7 +33,9 @@ jobs:
                   assert re.search(r'<html[^>]+lang="'+lang+r'"',s,re.I), f"Language: {p}"
                   assert "shinyapps.io" not in s, f"Experimental endpoint exposed: {p}"
                   if slug=="piloto":
-                      assert "public-demo" in s and "<details" in s and "<iframe" not in s and "<form" not in s, f"Demo is not static: {p}"
+                      assert "pilot-unavailable" in s and "public-demo" not in s and "<iframe" not in s and "<form" not in s, f"Pilot activity present: {p}"
+                  else:
+                      assert not re.search(r'href="[^"]*piloto\.html(?:#[^"]*)?"', s), f"Public pilot link: {p}"
                   if slug=="index":
                       assert 'id="intro-splash"' in s
                   for href in re.findall(r'href="([^"]+)"', s):
@@ -41,5 +43,5 @@ jobs:
                       if not href or href.startswith(("http:","https:","mailto:","javascript:","/")): continue
                       assert not href.endswith(".qmd"), f"Unrendered link {href} in {p}"
                       if href.endswith(".html"): assert (p.parent/href).resolve().exists(), f"Broken link {href} in {p}"
-          print("OK: 32 public pages; no Shiny endpoint or live pilot frame")
+          print("OK: 32 localized pages; no public pilot links, activities or endpoint")
           PY

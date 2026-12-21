@@ -19,6 +19,6 @@ toc: false
 <article class="v2-card"><h3>Avaliação responsável</h3><p>A abordagem exige evidência científica e supervisão humana. As capacidades adaptativas e seus efeitos estão em pesquisa, não são apresentados como validados.</p></article></div>
 ```
 ```{=html}
-<div class="v2-actions"><a class="v2-btn v2-primary" href="piloto.html">Ver demonstração →</a><a class="v2-btn" href="fundamentacion.html">Fundamentação →</a></div>
+<div class="v2-actions"><a class="v2-btn v2-primary" href="universidades.html">Para universidades →</a><a class="v2-btn" href="fundamentacion.html">Fundamentação →</a></div>
 ```
 

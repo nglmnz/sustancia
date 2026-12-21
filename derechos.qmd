@@ -18,7 +18,7 @@ toc: false
 
 - No se ha adoptado una licencia general Creative Commons ni una licencia abierta para el software. Cualquier futura licencia se identificará de forma explícita, con su alcance y titularidad.
 
-- El entorno de demostración es exclusivamente ilustrativo, no recibe respuestas ni recopila datos introducidos por el visitante. No introduzcas datos personales en comunicaciones o demostraciones sin un acuerdo adecuado.
+- El sitio no ofrece actividades de evaluación ni recibe respuestas de estudiantes. No envíes datos personales sin un acuerdo adecuado.
 
 Para permisos, colaboraciones, acceso a demostraciones institucionales o licencias, contacta al equipo.
 

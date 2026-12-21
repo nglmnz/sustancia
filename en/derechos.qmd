@@ -18,7 +18,7 @@ toc: false
 
 - No general Creative Commons license or open software license has been adopted. Any future license will be explicitly identified, including its scope and ownership.
 
-- The public demonstration is illustrative only and does not receive or collect visitor responses. Do not send personal data in communications or demonstrations without an appropriate agreement.
+- The site does not offer assessment activities or receive student responses. Do not send personal data without an appropriate agreement.
 
 Contact the team for permissions, collaboration, institutional demonstrations or licensing.
 
