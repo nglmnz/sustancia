@@ -1,0 +1,28 @@
+---
+title: ""
+pagetitle: "Rights and use — Sustancia"
+lang: en
+toc: false
+---
+
+::: {.hero}
+# Rights and conditions of use
+
+<p class="hero-sub">This website is a public presentation of the project. Publication does not constitute a general permission to reuse it.</p>
+
+:::
+
+- Rights in original content, code, design, name and visual identity belong to their respective rights holders. Third-party materials retain their own attribution and terms.
+
+- Reproduction, adaptation, distribution, incorporation into other products or commercial exploitation of protected content requires appropriate authorization, except where permitted by law or an explicitly stated license.
+
+- No general Creative Commons license or open software license has been adopted. Any future license will be explicitly identified, including its scope and ownership.
+
+- The public demonstration is illustrative only and does not receive or collect visitor responses. Do not send personal data in communications or demonstrations without an appropriate agreement.
+
+Contact the team for permissions, collaboration, institutional demonstrations or licensing.
+
+```{=html}
+<div class="v2-actions"><a class="v2-btn v2-primary" href="mailto:anmunozr@alumnos.uahurtado.cl">Request a meeting →</a></div>
+```
+

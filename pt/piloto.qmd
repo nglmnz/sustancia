@@ -1,24 +1,21 @@
 ---
-title: "Explore o protótipo"
-description: "Protótipo experimental atual do jogo Sustancia."
+title: ""
+pagetitle: "Demonstração — Sustancia"
 lang: pt-BR
-page-layout: full
+toc: false
 ---
 
 ::: {.hero}
-<div class="eyebrow">Versão experimental</div>
+# Explore uma atividade ilustrativa
 
-# Explore o <em>protótipo atual</em>
+<p class="hero-sub">Este exemplo estático ilustra a ideia educacional sem enviar informações a um sistema de avaliação nem solicitar dados pessoais.</p>
 
-<p class="hero-sub">Esta experiência está centrada na interpretação de resultados estatísticos, na elaboração de respostas e no feedback formativo. O diagnóstico adaptativo, o perfil longitudinal de domínio e os painéis institucionais fazem parte de uma etapa posterior.</p>
 :::
 
-O aplicativo incorporado abaixo está hospedado externamente em R/Shiny; sua disponibilidade depende do serviço de hospedagem. **A interface atual do jogo está em espanhol e ainda não foi traduzida para o português.** Não insira informações pessoais ou dados acadêmicos sensíveis nesta versão experimental.
+```{=html}
+<section class="public-demo v2-panel"><h2>Em um grupo de domicílios, a renda média é substancialmente superior à renda mediana. Qual interpretação é mais razoável?</h2><ol class="public-demo-options"><li>Todas as pessoas recebem aproximadamente a renda média.</li><li>Um pequeno número de rendas muito altas pode elevar a média.</li><li>A média superior, por si só, comprova a causa da desigualdade.</li></ol><details class="public-demo-details"><summary>Mostrar uma pista e reflexão</summary><p>Uma média alta pode ser influenciada por valores extremos. A mediana descreve a posição central; a diferença não pode, por si só, estabelecer uma causa ou determinar a renda de cada domicílio.</p></details><p class="v2-small">Exercício fictício com orientação pré-escrita. Não avalia seus conhecimentos, não utiliza o motor de Sustancia nem armazena respostas.</p></section>
+```
+```{=html}
+<div class="v2-actions"><a class="v2-btn v2-primary" href="universidades.html">Solicitar acesso institucional →</a></div>
+```
 
-<div class="v2-pilot-shell">
-  <iframe src="https://tbu8oh-angel0dario-munoz0ra0iman.shinyapps.io/app_v2_0309/" title="Protótipo experimental R/Shiny da Sustancia — interface em espanhol" loading="lazy" width="100%" height="780" style="border:0;border-radius:10px;"></iframe>
-</div>
-
-[Abra o protótipo em outra aba caso não carregue ↗](https://tbu8oh-angel0dario-munoz0ra0iman.shinyapps.io/app_v2_0309/)
-
-[Conheça a trajetória adaptativa proposta →](como-funciona.qmd)

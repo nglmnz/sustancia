@@ -1,24 +1,21 @@
 ---
-title: "Aztertu prototipoa"
-description: "Sustanciaren joko-prototipo esperimentala."
+title: ""
+pagetitle: "Erakustaldia — Sustancia"
 lang: eu
-page-layout: full
+toc: false
 ---
 
 ::: {.hero}
-<div class="eyebrow">Bertsio esperimentala</div>
+# Ariketa ilustratibo bat aztertu
 
-# Probatu <em>egungo prototipoa</em>
+<p class="hero-sub">Adibide estatiko honek ideia pedagogikoa erakusten du, ebaluazio-sistema batera informaziorik bidali edo datu pertsonalik eskatu gabe.</p>
 
-<p class="hero-sub">Esperientzia honek emaitza estatistikoak interpretatzea, erantzunak idaztea eta atzeraelikadura formatiboa jasotzea ahalbidetzen du. Diagnostiko egokitzailea, epe luzeko gaitasun-profila eta erakundeentzako panelak hurrengo garapen-fasekoak dira.</p>
 :::
 
-Jarraian agertzen den aplikazioa R/Shiny erabiliz garatu da eta kanpoko zerbitzari batean dago; haren erabilgarritasuna ostatu-zerbitzuaren araberakoa da. **Jokoaren egungo interfazea gaztelaniaz dago; oraindik ez dago euskarara itzulita. Ez sartu datu pertsonalik edo informazio akademiko sentikorrik bertsio esperimental honetan.**
+```{=html}
+<section class="public-demo v2-panel"><h2>Etxeen talde batean, batez besteko errenta mediana baino askoz handiagoa da. Zein interpretazio da zentzuzkoena?</h2><ol class="public-demo-options"><li>Pertsona guztiek batez besteko errentaren inguruko kopurua jasotzen dute.</li><li>Errenta oso altu gutxi batzuek batezbestekoa igo dezakete.</li><li>Batezbesteko handiagoak berez frogatzen du desberdintasunaren kausa.</li></ol><details class="public-demo-details"><summary>Ikusi pista eta hausnarketa</summary><p>Muturreko balioek batezbestekoan eragina izan dezakete. Medianak erdiko posizioa adierazten du; aldeak ez du berez kausa bat frogatzen, ezta etxe bakoitzaren errenta zehazten ere.</p></details><p class="v2-small">Fikziozko ariketa aurrez idatzitako orientazioarekin. Ez ditu zure ezagutzak ebaluatzen, ez du Sustanciaren motorra erabiltzen eta ez du erantzunik gordetzen.</p></section>
+```
+```{=html}
+<div class="v2-actions"><a class="v2-btn v2-primary" href="universidades.html">Eskatu erakunderako sarbidea →</a></div>
+```
 
-<div class="v2-pilot-shell">
-  <iframe src="https://tbu8oh-angel0dario-munoz0ra0iman.shinyapps.io/app_v2_0309/" title="Sustanciaren R/Shiny prototipo esperimentala — interfazea gaztelaniaz" loading="lazy" width="100%" height="780" style="border:0;border-radius:10px;"></iframe>
-</div>
-
-[Aplikazioa kargatzen ez bada, ireki beste fitxa batean ↗](https://tbu8oh-angel0dario-munoz0ra0iman.shinyapps.io/app_v2_0309/)
-
-[Ezagutu proposatutako ikaskuntza-ibilbide egokitzailea →](como-funciona.qmd)

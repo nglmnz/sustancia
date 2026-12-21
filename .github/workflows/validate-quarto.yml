@@ -1,9 +1,8 @@
-name: Validate Quarto and interactive components
+name: Validate public website
 on:
   pull_request:
     branches: [version-9-julio]
   workflow_dispatch:
-
 jobs:
   validate:
     runs-on: ubuntu-latest
@@ -12,104 +11,35 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: quarto-dev/quarto-actions/setup@v2
-      - name: Check JavaScript syntax
+      - name: Validate public JavaScript
         run: |
           node --check assets/sustancia-interactions.js
-          node -e "const fs=require('fs'),vm=require('vm');const s=fs.readFileSync('assets/language-switch.html','utf8').replace(/^<script>\\s*|\\s*<\\/script>$/g,'');new vm.Script(s)"
-      - name: Render complete website
+          node -e "const fs=require('fs'),vm=require('vm');const s=fs.readFileSync('assets/language-switch.html','utf8').trim().replace(/^<script>\\s*|\\s*<\\/script>$/g,'');new vm.Script(s)"
+      - name: Render clean public website
         run: quarto render
-      - name: Check generated pages and HTML components
+      - name: Validate localized pages, links and static demo
         run: |
           python - <<'PY'
           from pathlib import Path
-          pages = ["index", "pedagogia", "fundamentacion", "como-funciona", "universidades", "equipo", "piloto"]
-          for name in pages:
-              p = Path("_site") / (name + ".html")
-              assert p.exists(), f"Página faltante: {p}"
-              html = p.read_text(encoding="utf-8")
-              assert "quarto-bootstrap" in html, f"No se cargaron estilos Quarto: {name}"
-              assert "&lt;div class=" not in html, f"HTML visible como código en: {name}"
-              print(f"OK: {name}.html")
-          home = Path("_site/index.html").read_text(encoding="utf-8")
-          pedagogy = Path("_site/pedagogia.html").read_text(encoding="utf-8")
-          assert 'id="intro-splash"' in home and 'id="intro-video"' in home
-          assert 'class="cita-marco"' in home and '<video' in home
-          assert 'data-s3-examples' in home
-          assert 'data-s3-mastery' in pedagogy and 'data-s3-radar' in pedagogy
-          assert 'data-s3-dimensions' in pedagogy and 'data-s3-examples' in pedagogy
-          assert Path("_site/assets/sustancia-interactions.js").exists()
-          print("OK: interacción, video y componentes renderizados como HTML")
-          # Every section must have a directly readable English counterpart.
-          for name in pages:
-              p=Path("_site/en")/(name+".html")
-              assert p.exists(), f"English page missing: {p}"
-              html=p.read_text(encoding="utf-8")
-              assert 'lang="en"' in html[:500], f"English language metadata missing: {name}"
-              assert '<html' in html
-              assert '&lt;div class=' not in html, f"Escaped component in English page: {name}"
-              assert 'language-switch' in html or 'Ver esta página' in html, f"Language switch missing: {name}"
-              assert 'href="../assets/' not in html or (Path("_site/assets/sustancia-interactions.js")).exists()
-              print(f"OK: en/{name}.html")
-          enhome=Path("_site/en/index.html").read_text(encoding="utf-8")
-          enpedagogy=Path("_site/en/pedagogia.html").read_text(encoding="utf-8")
-          assert 'Reading a table is not the same as interpreting it.' in enhome
-          assert 'data-s3-examples' in enhome
-          assert 'data-s3-mastery' in enpedagogy
-          assert 'data-s3-dimensions' in enpedagogy
-          assert Path("_site/assets/sustancia-interactions.js").exists()
-          # Basque section parity, metadata, interactive components and local links.
-          for name in pages:
-              p=Path("_site/eu")/(name+".html")
-              assert p.exists(), f"Basque page missing: {p}"
-              html=p.read_text(encoding="utf-8")
-              assert 'lang="eu"' in html[:500], f"Basque metadata missing: {name}"
-              assert '<html' in html
-              assert '&lt;div class=' not in html, f"Escaped component in Basque page: {name}"
-              assert 'language-switch' in html, f"Language switch missing: {name}"
-              for href in __import__("re").findall(r'href="([^"]+)"',html):
-                  if href.startswith(("http:","https:","#","mailto:","javascript:")):
-                      continue
-                  if href.endswith(".qmd"):
-                      raise AssertionError(f"Unrendered QMD link in {p}: {href}")
-                  if href.endswith(".html"):
-                      assert (p.parent/href).resolve().exists(), f"Broken Basque link in {p}: {href}"
-              print(f"OK: eu/{name}.html")
-          euhome=Path("_site/eu/index.html").read_text(encoding="utf-8")
-          euped=Path("_site/eu/pedagogia.html").read_text(encoding="utf-8")
-          assert "Taula bat irakurtzea ez da hura interpretatzea." in euhome
-          assert 'data-s3-examples' in euhome
-          assert 'data-s3-mastery' in euped and 'data-s3-dimensions' in euped
-          js=Path("_site/assets/sustancia-interactions.js").read_text(encoding="utf-8")
-          assert "var isBasque" in js and "Beha daitekeen ebidentzia:" in js
-          assert "Euskara" in Path("_site/assets/language-switch.html").read_text(encoding="utf-8") if Path("_site/assets/language-switch.html").exists() else "Euskara" in euhome
-          print("OK: Basque translation and interactive localization")
-          # All local English-to-English links must resolve within the generated site.
-          import re
-          for name in pages:
-              p=Path("_site/en")/(name+".html")
-              html=p.read_text(encoding="utf-8")
-              for href in re.findall(r'href="([^"]+)"',html):
-                  if href.startswith(("http:","https:","#","mailto:","javascript:")):
-                      continue
-                  if href.endswith(".qmd"):
-                      raise AssertionError(f"Unrendered QMD link in {p}: {href}")
-                  if href.endswith(".html"):
-                      assert (p.parent/href).resolve().exists(), f"Broken internal link in {p}: {href}"
-          for name in pages:
-              p=Path("_site/pt")/(name+".html")
-              assert p.exists(), f"Portuguese page missing: {p}"
-              html=p.read_text(encoding="utf-8")
-              assert re.search(r'lang="pt(?:-BR)?"',html[:500],re.I), f"Portuguese metadata missing: {name}"
-              assert '&lt;div class=' not in html, f"Escaped Portuguese component: {name}"
-              assert "Português" in html, f"Portuguese switch missing: {name}"
-              for href in re.findall(r'href="([^"]+)"',html):
-                  if href.startswith(("http:","https:","#","mailto:","javascript:")):
-                      continue
-                  assert not href.endswith(".qmd"), f"Unrendered link: {href}"
-                  if href.endswith(".html"):
-                      assert (p.parent/href).resolve().exists(), f"Broken Portuguese link: {href}"
-          assert "data-s3-examples" in Path("_site/pt/index.html").read_text(encoding="utf-8")
-          assert "data-s3-mastery" in Path("_site/pt/pedagogia.html").read_text(encoding="utf-8")
-          assert "var isPortuguese" in js and "Evidência observável:" in js
-          print("OK: Spanish, English, Basque and Portuguese sections, metadata and working links")
+          import re, html
+          root = Path("_site").resolve()
+          slugs = ["index", "fundamentacion", "pedagogia", "como-funciona", "universidades", "equipo", "piloto", "derechos"]
+          for folder, lang in [("", "es"), ("en","en"), ("eu","eu"), ("pt","pt-BR")]:
+              for slug in slugs:
+                  p = root / folder / (slug+".html")
+                  assert p.exists(), f"Missing: {p}"
+                  s = p.read_text(encoding="utf-8")
+                  assert "quarto-bootstrap" in s, f"Missing Quarto theme: {p}"
+                  assert re.search(r'<html[^>]+lang="'+lang+r'"',s,re.I), f"Language: {p}"
+                  assert "shinyapps.io" not in s, f"Experimental endpoint exposed: {p}"
+                  if slug=="piloto":
+                      assert "public-demo" in s and "<details" in s and "<iframe" not in s and "<form" not in s, f"Demo is not static: {p}"
+                  if slug=="index":
+                      assert 'id="intro-splash"' in s
+                  for href in re.findall(r'href="([^"]+)"', s):
+                      href=html.unescape(href).split("#")[0].split("?")[0]
+                      if not href or href.startswith(("http:","https:","mailto:","javascript:","/")): continue
+                      assert not href.endswith(".qmd"), f"Unrendered link {href} in {p}"
+                      if href.endswith(".html"): assert (p.parent/href).resolve().exists(), f"Broken link {href} in {p}"
+          print("OK: 32 public pages; no Shiny endpoint or live pilot frame")
           PY

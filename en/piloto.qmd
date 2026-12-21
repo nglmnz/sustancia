@@ -1,24 +1,21 @@
 ---
-title: "Explore the prototype"
-description: "Sustancia's current experimental game prototype."
+title: ""
+pagetitle: "Demonstration — Sustancia"
 lang: en
-page-layout: full
+toc: false
 ---
 
 ::: {.hero}
-<div class="eyebrow">Experimental version</div>
+# Explore an illustrative activity
 
-# Explore the <em>current prototype</em>
+<p class="hero-sub">This static example illustrates the educational idea without sending information to an evaluation system or asking for personal data.</p>
 
-<p class="hero-sub">This experience currently focuses on interpreting statistical findings, writing responses, and receiving formative feedback. The adaptive diagnostic, longitudinal mastery profile, and institutional dashboards are part of a later development stage.</p>
 :::
 
-The embedded app below is hosted externally using R/Shiny; its availability depends on the hosting service. **The current game interface is in Spanish and has not yet been localized into English.** Please do not enter personal or sensitive academic information in this experimental version.
+```{=html}
+<section class="public-demo v2-panel"><h2>In a group of households, mean income is substantially higher than median income. Which interpretation is most reasonable?</h2><ol class="public-demo-options"><li>Everyone receives approximately the mean income.</li><li>A small number of very high incomes could increase the mean.</li><li>A higher mean by itself proves the cause of inequality.</li></ol><details class="public-demo-details"><summary>Show a hint and reflection</summary><p>A high mean can be influenced by extreme values. The median describes the central position; the difference alone cannot establish a cause or specify every household's income.</p></details><p class="v2-small">Fictional exercise with prewritten guidance. It neither evaluates your knowledge nor uses Sustancia's engine or stores responses.</p></section>
+```
+```{=html}
+<div class="v2-actions"><a class="v2-btn v2-primary" href="universidades.html">Request institutional access →</a></div>
+```
 
-<div class="v2-pilot-shell">
-  <iframe src="https://tbu8oh-angel0dario-munoz0ra0iman.shinyapps.io/app_v2_0309/" title="Sustancia experimental R/Shiny prototype — interface in Spanish" loading="lazy" width="100%" height="780" style="border:0;border-radius:10px;"></iframe>
-</div>
-
-[Open the prototype in a new tab if it does not load ↗](https://tbu8oh-angel0dario-munoz0ra0iman.shinyapps.io/app_v2_0309/)
-
-[Learn about the proposed adaptive learner journey →](como-funciona.qmd)
